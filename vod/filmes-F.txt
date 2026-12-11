@@ -100,7 +100,6 @@ Falsidade (2019)	dub=18:534011,20:287487,22:67486,26:67486,32:44539,http://encon
 Falso Positivo (2021)	dub=18:591634,20:306231,22:395687,22:395686,26:395687,26:395686,32:314646,32:314504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801500.mp4	leg=32:314504,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801402.mp4
 Falsos Milionários	dub=22:134008,22:134002,26:134008,26:134002,32:26040,32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778557.mp4	leg=32:72314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788773.mp4
 Falsos Milionários (2020)	dub=20:74158
-Falsos Milionários - 2021 -	leg=20:74116
 Fama	dub=18:3537
 Fama [28665]	dub=18:28665
 Fama a Qualquer Preço (2018)	dub=18:462693,22:196776,22:196775,26:196776,26:196775,32:15167,32:72319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775944.mp4	leg=20:154938,32:72319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788804.mp4
@@ -495,7 +494,7 @@ Finale: Diversão Mortal (2018)	dub=18:462347,20:152960
 Finalmente 18 (2013)	dub=18:107811,20:2600,22:403799,26:403799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805984.mp4
 Finalmente Livres (2018)	dub=18:519106
 Finalmente Você	dub=22:378011,26:378011,32:254651	leg=32:254651,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795876.mp4
-Finch (2021)	dub=18:522402,20:239307,20:74178.mkv,22:136790,22:136756,26:136790,26:136756,32:55905,32:35845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785131.mp4	leg=20:155012,32:72633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788887.mp4
+Finch (2021)	dub=18:522402,20:74178.mkv,22:136790,22:136756,26:136790,26:136756,32:55905,32:35845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785131.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781032.mp4	leg=20:155012,32:72633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788887.mp4
 Finch 4K	dub=22:359665,26:359665,32:55905
 Find Her	leg=18:979280.mp4?lang=leg
 Finding Agnes	dub=22:89013,26:89013,32:72624	leg=32:72624,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788840.mp4
@@ -537,7 +536,7 @@ Fittest on Earth: Next Gen (2022)	leg=20:155001
 Five Feet Apart Legendado	leg=22:23739,26:23739,32:72657,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789093.mp4
 Five Nights at Freddy's 2 (2025)	dub=18:1228246,20:281934,22:359667,22:359666,26:359667,26:359666,32:55924,32:512,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785423.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796050.mp4	leg=32:72684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788832.mp4
 Five Nights at Freddy's 2 4K	dub=22:360043,26:360043,32:55924
-Five Nights at Freddy's - O Pesadelo Sem Fim (2023)	dub=18:507089,20:239330,20:215486,22:233516,22:226991,26:233516,26:226991,32:55910,32:48916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785284.mp4	leg=32:72679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788805.mp4
+Five Nights at Freddy's - O Pesadelo Sem Fim (2023)	dub=18:507089,20:215486,22:233516,22:226991,26:233516,26:226991,32:55910,32:48916,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785284.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783545.mp4	leg=32:72679,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788805.mp4
 Five Nights at Freddy's - O Pesadelo Sem Fim 4K	dub=22:233508,26:233508,32:55910
 Fixies - Amigos Secretos	dub=18:483165,22:43806,26:43806,32:9519,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774476.mp4
 Flag Day Lembranças Perdidas	dub=22:169761,22:169760,26:169761,26:169760,32:26144,32:72694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778447.mp4	leg=32:72694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788880.mp4
@@ -643,7 +642,7 @@ Fome de Poder (2016)	dub=18:310307,20:42707,22:20991,26:20991,32:26191,http://en
 Fome de Sucesso (2023)	dub=18:1071806,20:151668,22:191481,22:191479,26:191481,26:191479,32:26196,32:72797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778349.mp4	leg=20:155019,32:72797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789100.mp4
 Fome de Viver	dub=18:11654
 Fomos Canções (2021)	dub=18:776909,20:73735,22:130259,22:130238,26:130259,26:130238,32:42002,32:72799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781946.mp4	leg=32:72799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789132.mp4
-Fomos Heróis (2002)	dub=18:10590,20:239336,20:702,22:157975,26:157975,32:3733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803991.mp4
+Fomos Heróis (2002)	dub=18:10590,20:702,20:2293,22:157975,26:157975,32:3733,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803991.mp4
 Fonte da Vida	dub=18:1381,22:320891,22:320890,26:320891,26:320890,32:26201,32:72803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778377.mp4	leg=32:72803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788760.mp4
 Foo Fighters: Live At Wembley Stadium	dub=18:22258
 Foo Fighters: Rock In Rio 2019 (2019)	dub=20:40666

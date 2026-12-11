@@ -1964,6 +1964,8 @@
 1	8	leg	19:303272/1/8.mp4?lang=leg
 1	9	dub	19:303272/1/9,23:407353,27:407353
 1	9	leg	19:303272/1/9.mp4?lang=leg
+1	10	dub	19:303272/1/10
+1	10	leg	19:303272/1/10.mp4?lang=leg
 @Magic-Kyun Renaissance
 1	1	leg	https://nsrv.classotaku.app/file/classgg/5832/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/5832/2.mp4

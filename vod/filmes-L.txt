@@ -448,7 +448,7 @@ Liga da Justiça de Zack Snyder (2021)	dub=18:791373,20:41822,20:17459,22:100339
 Liga da Justiça de Zack Snyder 4K	dub=22:99863,26:99863,32:56636
 Liga da Justiça Deuses e Monstros	dub=18:323027,22:358827,22:358826,26:358827,26:358826,32:52777,32:76971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804625.mp4	leg=32:76971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789589.mp4
 Liga da Justiça Guerra	dub=18:217993,22:348807,22:348806,26:348807,26:348806,32:9872,32:76965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774079.mp4	leg=32:76965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789558.mp4
-Liga da Justiça: Mundo Bélico (2023)	dub=18:1003581,20:239358,20:154676,22:205538,22:205537,26:205538,26:205537,32:9868,32:76972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774045.mp4	leg=20:155962,32:76972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789622.mp4
+Liga da Justiça: Mundo Bélico (2023)	dub=18:1003581,20:154676,22:205538,22:205537,26:205538,26:205537,32:9868,32:76972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774045.mp4	leg=20:155962,32:76972,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789622.mp4
 Liga da Justica Os Cinco Fatais	dub=22:358829,22:358828,26:358829,26:358828,32:56641,32:9857,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785640.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774453.mp4	leg=32:76977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789653.mp4
 Liga da Justiça: Os Cinco Fatais (2019)	dub=20:936
 Liga da Justiça Os Cinco Fatais 4K	dub=22:359203,26:359203,32:56641
@@ -914,7 +914,7 @@ Luta de Classes em Beverly Hills (1989)	dub=18:60276,20:285273,22:310753,26:3107
 Luta de Garotas	dub=22:104401,26:104401,32:4762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803529.mp4
 Luta e Sobrevivência (2021)	dub=18:722780,20:218922,22:244922,22:244921,26:244922,26:244921,32:49560,32:77421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783918.mp4	leg=32:77421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789932.mp4
 Luta Pela Fé	dub=18:616464,22:85156,26:85156,32:27465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778699.mp4
-Luta Pela Fé: A História do Padre Stu (2022)	dub=18:809140,20:239344,20:238640,22:161515,22:161508,26:161515,26:161508,32:56707,32:27470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785542.mp4	leg=20:155999
+Luta Pela Fé: A História do Padre Stu (2022)	dub=18:809140,20:238640,20:126667,22:161515,22:161508,26:161515,26:161508,32:56707,32:27470,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785542.mp4	leg=20:155999
 Luta Pela Fé A História do Padre Stu 4K	dub=22:163293,26:163293,32:56707
 Luta pela liberdade	dub=18:639557,22:176788,22:176786,26:176788,26:176786,32:44825,32:77416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782732.mp4	leg=32:77416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789903.mp4
 Luta pela liberdade (2021)	dub=20:143556	leg=20:156001

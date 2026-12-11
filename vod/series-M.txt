@@ -68,7 +68,7 @@ Magia Record: Puella Magi Madoka Magica Side Story		0	25
 Magia Record: Puella Magi Madoka Magica Side Story	2020	0	25
 Magias & Miados		0	9
 Magic Kaito 1412		0	11
-Magic Knight Rayearth (2026)	2026	0	9
+Magic Knight Rayearth (2026)	2026	0	10
 Magic-Kyun Renaissance		0	13
 Magic Maker How to Make Magic in Another World		0	12
 Magic Repo Man: Dumped by My Party, I'll Cash In With a Cute Support Fairy to Become the Strongest! (2026)		0	1
@@ -361,7 +361,7 @@ MaveriX		3	10
 Mawaru Penguindrum		3	24
 Max Verstappen: Anatomia de um Campeão		3	3
 Máxima		3	12
-Maxton Hall - O mundo entre nós	2024	3	12
+Maxton Hall - O mundo entre nós	2024	3	14
 May I Ask for One Final Thing		3	13
 Maya e os 3 Guerreiros	2021	3	9
 Mayans M.C		3	50
@@ -667,7 +667,7 @@ Milton e o Clube da Esquina		6	6
 Milton e o Clube da Esquina	2020	6	6
 Mina Settembre		6	12
 Minami-ke		6	13
-Minami Uma Advogada Extraordinária		6	5
+Minami Uma Advogada Extraordinária		6	6
 Minami Uma Advogada Extraordinária	2026	6	6
 Mindhunter		6	19
 Mineradores Digitais		6	11
@@ -866,6 +866,7 @@ Moranguinho: Aventuras em Tutti-Frutti		8	39
 Moranguinho na Cidade Grande	2021	8	40
 Morde & Assopra		8	179
 Morde & Assopra	2011	8	179
+Mordida de Amor		8	8
 More than a Married Couple, but Not Lovers		8	12
 Moria		8	8
 Moriarty the Patriot		8	24
@@ -897,7 +898,7 @@ MotoGP Unlimited (2022)		8	8
 Motorheads: Velozes e Apaixonados	2025	8	10
 Motorvalley		8	6
 Motorvalley	2026	8	6
-Motos Sagradas		8	6
+Motos Sagradas		9	6
 Mou Ippon!		9	13
 MOURINHO		9	3
 Mouse		9	20
@@ -997,7 +998,7 @@ Musashino		9	15
 MUSHI-SHI		9	46
 Mushibugyo		9	26
 Mushikago no Cagaster		9	7
-Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga		9	12
+Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga		10	12
 Mushoku Tensei: Jobless Reincarnation	2021	10	63
 Mushoku Tensei Jobless Reincarnation Dublado		10	21
 Music Box		10	1

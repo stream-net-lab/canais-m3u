@@ -32,7 +32,7 @@ Bad Genius The Series		0	12
 Bad Guys		0	12
 Bad Guys [209407]		0	12
 Bad Guys	2014	0	12
-Bad Monkey	2024	0	11
+Bad Monkey	2024	0	12
 Bad Prosecutor		0	12
 Bad Thoughts		0	12
 Badzaat - Badzaat		0	44
@@ -513,8 +513,7 @@ Borgen		5	30
 Borges		5	10
 Boris		5	11
 BÖRÜ: Esquadrão Lobo		5	6
-Boruto- Naruto Next Generations		5	602
-Boruto: Naruto Next Generations	2017	5	602
+Boruto: Naruto Next Generations	2017	5	869
 Bosch	2015	5	70
 Bosch: O Legado		5	30
 Bosé		5	6
@@ -598,7 +597,7 @@ Britannia	2018	5	27
 Broadchurch		5	21
 Brockmire		5	8
 Broken of Love		5	8
-Brooklyn Nine Nine		6	153
+Brooklyn Nine Nine		5	153
 Brooklyn Nine-Nine: Lei e Desordem		6	152
 Brotherhood		6	64
 Brotherhood	2006	6	29

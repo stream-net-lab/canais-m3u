@@ -88,7 +88,7 @@ Ilha dos Macacos		0	3
 Ilha Rá-Tim-Bum		0	52
 Ilha Record		0	86
 Ilhados com a Sogra		0	32
-Ilhados com a Sogra	2023	0	8
+Ilhados com a Sogra	2023	0	32
 Ilhados e Desesperados		0	53
 Ilhas Selvagens		0	5
 Ilhas Tropicais		0	3

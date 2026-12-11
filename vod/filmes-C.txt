@@ -105,7 +105,6 @@ Caçadores de Mentes (2004)	dub=18:16617,20:297541,22:313100,22:313099,26:313100
 Caçadores de Obras-Primas (2014)	dub=18:152760,20:695,22:33978,26:33978,32:24583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778155.mp4
 Caçadores de Recompensa	dub=18:209504
 Caçadores de Recompensas	dub=22:62554,26:62554,32:2732,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803312.mp4
-Caçadores de Recompensas (2022)	dub=20:239426
 Caçadores de Tesouros	dub=18:435848,22:141524,26:141524,32:2746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802947.mp4
 Caçadores de Trolls A Ascensão dos Titãs	dub=18:730840,22:113037,26:113037,32:9119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774462.mp4
 Caçadores de Trolls: A Ascensão dos Titãs (2021)	dub=20:42696
@@ -132,7 +131,7 @@ Cada um Dá o Que Tem	dub=18:283164
 Cada Um na Sua Casa (2015)	dub=18:228161,22:373813,22:373812,26:373813,26:373812,32:33684,32:253297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780363.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780390.mp4	leg=32:253297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795314.mp4
 Cada um Tem a Gêmea que Merece (2011)	dub=18:71880,20:262312,22:20547,26:20547,32:13682,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775159.mp4
 Cada Um Vive Como Quer	dub=18:26617
-Cadafalso	dub=22:409076,22:409075,26:409076,26:409075
+Cadafalso	dub=18:1329223,22:409076,22:409075,26:409076,26:409075
 Cadáver	dub=22:202577,22:202576,26:202577,26:202576,32:48083,32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783635.mp4	leg=32:66852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787403.mp4
 Cadaver (2012)	dub=20:64848
 Cadáver (2018)	dub=18:434555
@@ -220,7 +219,7 @@ Call to Duty - Fora de Alcance	dub=18:382542,22:384661,22:384660,26:384661,26:38
 Calm with Horses	dub=18:574396
 Calmaria	dub=22:23818,26:23818,32:44078,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782492.mp4
 Calmaria (2019)	dub=18:452832,20:3070
-Calor Mortal (2022)	dub=18:1015963,20:239429,20:217764,22:239783,22:239782,26:239783,26:239782,32:2579,32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802948.mp4	leg=32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787551.mp4
+Calor Mortal (2022)	dub=18:1015963,20:217764,22:239783,22:239782,26:239783,26:239782,32:2579,32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802948.mp4	leg=32:66869,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787551.mp4
 Calor Mortífero (2024)	dub=18:1108566,20:248762,22:287377,22:287375,26:287377,26:287375,32:55050,32:44082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784800.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782520.mp4	leg=32:66876,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787605.mp4
 Calor Mortífero 4K	dub=22:287376,26:287376,32:55050
 Cam	dub=18:521935
@@ -499,7 +498,7 @@ Carrossel de Emoções (1964)	dub=18:2094,20:91329
 Carrossel Mágico	dub=18:1314829,22:403321,22:403320,26:403321,26:403320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805920.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805961.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806021.mp4
 Carrossel - O Filme (2015)	dub=18:307226,20:1819,22:165172,26:165172,32:37324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781414.mp4
 Carruagens de Fogo (1981)	dub=18:9443,22:104499,26:104499,32:24551,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777978.mp4
-Carta Para Além dos Muros (2019)	dub=18:632903,20:42740,22:31918,26:31918
+Carta Para Além dos Muros (2019)	dub=18:632903,22:31918,26:31918
 Carta Selvagem (2015)	dub=18:265208,20:239379
 Cartão de Natal	dub=18:449755
 Cartas da Guerra	dub=22:401495,26:401495	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802680.mp4
@@ -607,7 +606,7 @@ Casamento Forcado A Paixao do Tiago	dub=32:303492	leg=32:303492,http://encontrea
 CASAMENTO FORCADO COM MEU CHEFE	dub=32:301855	leg=32:301855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797888.mp4
 Casamento Grego	dub=18:8346,22:48223,26:48223,32:13803,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775157.mp4
 Casamento Grego 2	dub=18:302688,22:48224,26:48224,32:13798,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775125.mp4
-Casamento Grego 3 (2023)	dub=18:1001811,20:239329,20:215485,22:233495,22:233492,26:233495,26:233492,32:55138,32:13812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784951.mp4	leg=32:67147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787689.mp4
+Casamento Grego 3 (2023)	dub=18:1001811,20:215485,22:233495,22:233492,26:233495,26:233492,32:55138,32:13812,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784951.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775232.mp4	leg=32:67147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787689.mp4
 Casamento Grego 3 4K	dub=22:233494,26:233494,32:55138
 CASAMENTO IMPREVISTO COM MEU CASO DE UMA NOITE	dub=32:301901	leg=32:301901,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798161.mp4
 Casamento Letal nos EUA (2025)	dub=18:1466938,20:260112,22:320767,22:320766,26:320767,26:320766,32:67157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802826.mp4	leg=20:261451,32:67157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787749.mp4
@@ -861,7 +860,7 @@ Charlie: O Super Cão (2025)	dub=18:1276521,20:295217,22:374484,22:374483,26:374
 Charlie's Angels (1976)	leg=20:154578
 Charlie Says (2013)	leg=20:154577
 Charlie Says Legendado	leg=22:30662,26:30662,32:67473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787650.mp4
-Charlie: Um Cachorro Especial (2022)	dub=18:634120,20:239425,20:217509,22:237191,22:237171,26:237191,26:237171,32:11943,32:67477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774928.mp4	leg=32:67477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787670.mp4
+Charlie: Um Cachorro Especial (2022)	dub=18:634120,20:217509,22:237191,22:237171,26:237191,26:237171,32:11943,32:67477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774928.mp4	leg=32:67477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787670.mp4
 Charlie, Um Grande Garoto (2008)	dub=18:8669,20:269636,22:365249,22:365248,26:365249,26:365248
 Charlie, Você Está Aí (2019)	dub=18:433989,20:248138,22:284516,22:284515,26:284516,26:284515
 Charlies Angels	dub=22:35964,26:35964,32:67488	leg=32:67488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787725.mp4
@@ -2003,6 +2002,7 @@ Cortina de Fumaça	dub=18:10149
 Cortina de Fumaça [840652]	dub=18:840652
 Cortina de Fumaça (2021)	dub=20:145403
 Corvo Branco (2022)	dub=18:966220,20:239691,20:239987,22:208330,22:208327,26:208330,26:208327,32:36905,32:68576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781134.mp4	leg=32:68576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787941.mp4
+CORVOS	dub=18:1685076
 Cory Carson e o Natal	dub=18:766534
 Cosas Imposibles (2021)	leg=18:667257.mp4?lang=leg,20:154651
 Cosas insignificantes	dub=22:122901,26:122901,32:24963,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777977.mp4
@@ -2298,7 +2298,6 @@ O Chamado da Floresta 4K	dub=22:45101,26:45101,32:57345
 O Clube do Crime das Quintas-Feiras 4K	dub=22:374354,22:373361,26:374354,26:373361,32:251516,32:253315
 O Cobrador de Dívidas 4K	dub=22:391575,26:391575,32:311325
 O Coelhinho de Veludo 4K	dub=22:229151,26:229151,32:57353
-O Colecionador de Sacis	dub=22:408344,26:408344
 O Concerto Maldito, Sinfonia do Mal 4K	dub=22:297459,26:297459
 O Conde 4K	dub=22:216038,26:216038,32:57350
 O Conde de Monte Cristo 4K	dub=22:309558,26:309558,32:57356

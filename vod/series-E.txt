@@ -264,6 +264,7 @@ Esconda-se		2	12
 Escondi Você no Meu Coração		2	7
 Escondida - Annemizi Saklarken		2	8
 Escorpiao - Akrep		2	19
+Escrava Isaura		2	71
 Escrava Mãe		2	159
 Escrava Mãe	2016	2	159
 Escravos da Fé - Os Arautos do Evangelho		2	3
@@ -297,7 +298,7 @@ Esquadrão de Heróis	2009	2	52
 Esquadrão Especial Winspector		2	49
 Esquadrão Especial Winspector	1990	2	49
 Esquadrão Relâmpago Changeman		2	55
-Esquadrão Relâmpago Changeman	1985	2	55
+Esquadrão Relâmpago Changeman	1985	3	55
 Esquadrao Resgate		3	84
 Esquadrão Suicida: Isekai	2024	3	10
 Esquadrão Super Feras Liveman		3	49
@@ -358,6 +359,7 @@ Estudos Sociais Crescendo na Era Digital		3	5
 Eta Mundo Melhor		3	220
 Êta Mundo Melhor!	2025	3	218
 Eternal Yesterday		3	8
+Eternally Yours		3	3
 Eternamente Apaixonados		3	120
 Ethan o Caminhão Basculante	2017	3	26
 Etiqueta pelo Mundo		3	6
@@ -396,8 +398,8 @@ Eu Sou Aquele		3	8
 Eu Sou Aquele	2026	3	8
 Eu Sou Franky		3	160
 Eu Sou Groot		3	10
-Eu sou Mae - Sandık Kokusu		3	50
-Eu sou o Conde Mais Bonito	2025	3	13
+Eu sou Mae - Sandık Kokusu		4	50
+Eu sou o Conde Mais Bonito	2025	4	13
 Eu Sou o Máximo	1997	4	9
 Eu Te Amo, Agora Morra: O Caso de Michelle Carter	2019	4	2
 Eu Tenho Um Problema - Bir Derdim Var		4	6

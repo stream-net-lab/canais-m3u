@@ -101,7 +101,7 @@ Jaula	dub=32:49373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/27836
 Jaula [960875]	dub=18:960875,22:178579,22:178558,26:178579,26:178558,32:49373,32:75726
 Javali Assassino	dub=22:406428,22:406427,26:406428,26:406427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085594.mp4
 Javier Milei la revolución liberal	dub=18:1155525,22:347180,22:347179,26:347180,26:347179,32:75737	leg=32:75737,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789593.mp4
-Javyju - Bom Dia	dub=22:409068,22:409067,26:409068,26:409067
+Javyju - Bom Dia	dub=18:1329125,22:409068,22:409067,26:409068,26:409067
 Jawan	leg=18:872906.mp4?lang=leg
 Jaws vs. the Meg	dub=18:1159566,22:346836,22:346835,26:346836,26:346835,32:75742	leg=32:75742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789626.mp4
 Jay Kelly (2025)	dub=18:1069905,20:279963,22:355562,22:355561,26:355562,26:355561,32:602,32:75757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795862.mp4	leg=32:75757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789324.mp4
@@ -137,7 +137,7 @@ Jesse Stone Sem Remorso	dub=18:43263,22:369415,22:369414,26:369415,26:369414,32:
 Jesse Stone Tempo de Despertar	dub=18:26114,22:369417,22:369416,26:369417,26:369416,32:99387,32:99561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794530.mp4	leg=32:99561,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794797.mp4
 Jessica Kirson: Eu Sou o Cara (2025)	leg=20:261430
 Jester 2 Nao Da para Enganar A Morte Duas Vezes (2025)	dub=18:1519168
-Jester: A Morte Sorri (2023)	dub=18:1118595,20:239333,20:216347,22:233789,22:233788,26:233789,26:233788,32:49377,32:75768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783627.mp4	leg=32:75768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789384.mp4
+Jester: A Morte Sorri (2023)	dub=18:1118595,20:216347,22:233789,22:233788,26:233789,26:233788,32:49377,32:75768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783627.mp4	leg=32:75768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789384.mp4
 Jester Não Dá para Enganar A Morte Duas Vezes	dub=22:377112,22:377111,26:377112,26:377111,32:254240,32:254767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795683.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796406.mp4	leg=32:254229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796022.mp4
 Jester: Não Dá para Enganar A Morte Duas Vezes (2025)	dub=20:296400
 Jesus	dub=18:691777,22:48187,26:48187,32:40828,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805393.mp4
@@ -156,6 +156,7 @@ Jewel Thief - The Heist Begins	dub=22:319125,22:319124,26:319125,26:319124,32:43
 Jexi	dub=22:33378,26:33378,32:75789	leg=32:75789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789475.mp4
 Jexi Um Celular Sem Filtro	dub=22:42952,26:42952,32:15762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775936.mp4
 Jexi - Um Celular Sem Filtro (2019)	dub=20:42084
+Jezabel	dub=18:1392110
 JFK: A História Não Contada	dub=18:209262
 JFK A Pergunta Que Não Quer Calar	dub=18:820,22:380524,22:380523,26:380524,26:380523,32:290739,32:290767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796851.mp4	leg=32:290767,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796814.mp4
 JFK What The Doctors Saw	dub=22:367412,26:367412,32:98345	leg=18:1198680.mp4?lang=leg,32:98345,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794579.mp4
@@ -315,7 +316,7 @@ Jogos Mortais: Jigsaw (2017)	dub=18:298250,20:153050,22:95886,26:95886,32:49420,
 Jogos Mortais: O Final (2010)	dub=18:41439,20:805,20:153051,22:95885,26:95885,32:49428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783923.mp4
 Jogos Mortais V (2008)	dub=18:11917,20:803,20:153048,22:95883,26:95883,32:49423,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783899.mp4
 Jogos Mortais VI (2009)	dub=18:22804,20:804,20:153049,22:95884,26:95884,32:49433,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783953.mp4
-Jogos Mortais X (2023)	dub=18:951491,20:239314,20:160151,22:223096,22:221638,26:223096,26:221638,32:56438,32:56443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785163.mp4	leg=32:75967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789421.mp4
+Jogos Mortais X (2023)	dub=18:951491,20:160151,22:223096,22:221638,26:223096,26:221638,32:56438,32:56443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785163.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785193.mp4	leg=32:75967,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789421.mp4
 Jogos Mortais X 4K	dub=22:223081,22:223079,26:223081,26:223079,32:56438,32:56443
 Jogos Patrióticos	dub=18:9869,22:111591,26:111591,32:27082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778784.mp4
 Jogos Psicológicos (2021)	dub=18:773543,20:145666,22:179759,22:179736,26:179759,26:179736,32:27086,32:75959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778810.mp4	leg=32:75959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789760.mp4
@@ -521,7 +522,7 @@ June 4K	dub=32:56481,32:300779
 June e John (2025)	dub=18:1216571,20:267145,22:335549,22:335548,26:335549,26:335548,32:42114,32:76118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781926.mp4	leg=32:76118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789634.mp4
 Jung_E (2023)	dub=18:843794,20:148578,22:185322,22:185321,26:185322,26:185321,32:35995,32:76129,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780617.mp4	leg=32:76129,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789696.mp4
 Jungle Boy	dub=18:957447,22:358105,26:358105,32:9710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774251.mp4
-Jungle Cruise (2021)	dub=18:451048,20:41933,20:239305,22:115508,22:115500,26:115508,26:115500,32:56486,32:4439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785505.mp4	leg=20:155895,32:76124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789667.mp4
+Jungle Cruise (2021)	dub=18:451048,20:41933,20:41700,22:115508,22:115500,26:115508,26:115500,32:56486,32:4439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785505.mp4	leg=20:155895,32:76124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789667.mp4
 Jungle Cruise 4K	dub=22:117057,26:117057,32:56486
 Jungle - Protegendo a Selva	dub=22:43809,26:43809,32:4443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803557.mp4
 Jungle Run (2021)	leg=20:155896
@@ -623,7 +624,7 @@ Juventude Perdida (1985)	dub=18:563230,20:153055
 Juventude Perdida (2019)	dub=20:251623,20:159801
 Juventudes Roubadas (2015)	dub=18:284689
 Juwanna Mann	dub=22:380470,22:380469,26:380470,26:380469,32:290726,32:290769,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796875.mp4	leg=32:290769,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796855.mp4
-Juzé	dub=22:409065,26:409065
+Juzé	dub=18:1314562,22:409065,26:409065
 O Jogo da Garrafa 4K	dub=22:313603,26:313603,32:57479
 O Jogo da Viúva 4K	dub=22:374334,22:373330,26:374334,26:373330,32:251518,32:253565
 O Jogo de Amor	dub=22:199618,22:159932,26:199618,26:159932

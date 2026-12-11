@@ -125,6 +125,7 @@ Ilusões Perigosas	dub=18:18801,22:376920,26:376920,32:253863,http://encontreaqu
 Imaculada (2024)	dub=18:1041613,20:242624,22:273068,22:273067,26:273068,26:273067,32:56277,32:49233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785443.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783849.mp4	leg=32:74983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789456.mp4
 Imaculada 4K	dub=22:274964,26:274964,32:56277
 Imagem da Incompletude	dub=32:253855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795866.mp4
+Imagens de uma Despedida	dub=18:1532538
 Imagens do Além (2008)	dub=18:10885,20:304781,22:319849,22:319848,26:319849,26:319848,32:49237,32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783880.mp4	leg=32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789646.mp4
 Imagens do Inconsciente - Em Busca do Espaço Cotidiano	dub=18:811104,22:324007,26:324007
 Imaginário: Brinquedo Diabólico (2024)	dub=18:1125311,20:239625,20:227989,22:255255,22:255253,26:255255,26:255253,32:56281,32:49239,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785524.mp4	leg=32:74989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789519.mp4
@@ -244,7 +245,7 @@ Indecente (2022)	dub=20:91124
 Independence Day (1996)	dub=18:602,20:1941,22:91998,26:91998,32:4194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803755.mp4
 Independence Day: O Ressurgimento (2016)	dub=18:47933,22:91999,26:91999,32:4187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803687.mp4
 Indiana Jones 4: The Return of a Legend (2008)	dub=20:73072
-Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,20:239323,20:186712,22:230297,22:216986,26:230297,26:216986,32:56331,32:11977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785373.mp4	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4
+Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,20:186712,22:230297,22:216986,26:230297,26:216986,32:56331,32:11977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785373.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774778.mp4	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4
 Indiana Jones e A Relíquia do Destino 4K	dub=22:230281,26:230281,32:56331
 Indiana Jones e a Última Cruzada (1989)	dub=18:89,20:73071,20:73069,22:183748,26:183748,32:4190,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803720.mp4
 Indiana Jones e o Reino da Caveira de Cristal	dub=22:157999,26:157999,32:4198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803789.mp4
@@ -388,6 +389,7 @@ Insônia Mortal	dub=18:677135	leg=18:677135.mp4?lang=leg
 Inspetor Aranha (2022)	dub=18:987750,20:147080,22:184069,22:184061,26:184069,26:184061,32:9679,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773972.mp4	leg=20:155685,32:75336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789451.mp4
 Inspetor Bugiganga	dub=18:332,22:101657,26:101657,32:4246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803742.mp4
 Inspetor Bugiganga 2	dub=18:19766,22:344560,22:344559,26:344560,26:344559,32:15663,32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775681.mp4	leg=32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789428.mp4
+Inspetor Gallo e o Rapto da Garota de Sanja City	dub=18:1392251
 Inspetor Zende (2025)	dub=18:1404864,20:272071,22:343559,26:343559,32:75341	leg=32:75341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789479.mp4
 Inspiração de Natal	dub=22:230282,22:230272,26:230282,26:230272,32:39849,32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781833.mp4	leg=32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789509.mp4
 Instacrime	dub=22:400053,26:400053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802040.mp4
@@ -656,7 +658,6 @@ Ivy e Bean: O Fantasma do Banheiro (2022)	dub=20:130110	leg=20:155713
 Iwájú Um Novo Dia	dub=22:366332,26:366332,32:97268	leg=32:97268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794303.mp4
 Iz sve snage	dub=18:1107511
 Izzy Lyon - O Rei do Giro (2022)	dub=18:832755,20:267118,22:297429,22:297428,26:297429,26:297428,32:15699,32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775888.mp4	leg=32:75627,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789405.mp4
-O império de um navegador	dub=22:408346,26:408346
 O Império (do Besteirol) Contra-Ataca Reboot	dub=22:36062,26:36062,32:17726
 O Inventor A Procura de Sangue no Vale do Silicio	dub=22:25182,26:25182
 O Irmao Do Ex Namorado Me Adora	dub=22:389609,26:389609

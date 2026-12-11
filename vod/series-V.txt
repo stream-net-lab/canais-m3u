@@ -213,12 +213,15 @@ Vinte e Cinco, Vinte e Um		2	16
 Vinte e Poucos Anos: Em Austin		2	12
 Vinte e Um		2	16
 Vinyl		2	10
+Violência Excessiva: O Que Aconteceu com Todd Stermer?		2	3
 Violet Evergarden		2	13
 Violeta como O Mar		2	12
 Violetta		2	240
 Violetta	2012	2	160
 Violetta Momentos Favoritos		2	72
+Vira Lata		2	90
 Viral Hit		2	12
+Viral Hit [246029]		2	12
 Virando o Jogo dos Campeões		2	20
 Virei Vampira	2023	2	16
 Virgens		2	6
@@ -295,9 +298,9 @@ Volume		2	6
 Voo 370: O Avião que Desapareceu		2	3
 Voo Criminoso		2	8
 Voo Criminoso	2024	2	8
-Voo IC 814: Sequestro a Bordo		2	6
-Voo IC 814: Sequestro a Bordo	2024	2	6
-Vortex		2	6
+Voo IC 814: Sequestro a Bordo		3	6
+Voo IC 814: Sequestro a Bordo	2024	3	6
+Vortex		3	6
 Vosso Reino		3	14
 Vou Viver de HQ		3	6
 Vovô e Eu		3	85

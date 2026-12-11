@@ -2,7 +2,6 @@ A Queda 4k	dub=22:182584,26:182584,32:54272
 A Química que Há Entre Nós 4K	dub=22:282067,26:282067,32:54277
 As Quatro Estações do Amor 4K	dub=22:319544,26:319544,32:54674
 O Quarto ao Lado 4K	dub=22:318441,26:318441,32:57644
-O Que Fica	dub=22:409082,26:409082
 O Que Fica por Dizer 4K	dub=22:399001,26:399001
 O Que Tiver Que Ser 4K	dub=22:295719,26:295719,32:57649
 O Quebra Nozes e os Quatro Reinos 4K	dub=22:22515,26:22515
@@ -167,6 +166,7 @@ Quatro Histórias de Desejo 3 (2026)	dub=18:1451944,20:306503,22:397872,22:39787
 Quatro Histórias de Desejo 3 4K	dub=22:398360,26:398360
 Quatro Histórias de Fantasmas	dub=22:33405,26:33405,32:51593,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784130.mp4
 Quatro Histórias de Fantasmas (2020)	dub=20:40791
+Quatro Homens e um Destino	dub=18:1230052
 Quatro Irmãos	dub=18:8292,22:367055,26:367055,32:97836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804599.mp4
 QUATRO IRMAS IMPLORAM-ME PARA IR PARA CASA	dub=22:389636,26:389636,32:302711	leg=32:302711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798469.mp4
 Quatro Leões	dub=22:400875,26:400875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802441.mp4
@@ -223,7 +223,7 @@ Queen Of Spades Through The Looking Glass	dub=18:575361,22:41844,26:41844,32:873
 Queen & Slim (2019)	leg=20:158298
 Queen - The Freddie Mercury Tribute Concert 10th Anniversary Documentary	dub=18:719202
 Queen Tut (2024)	dub=18:1020386,20:288321,22:367463,22:367462,26:367463,26:367462,32:98609,32:98683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794280.mp4	leg=32:98683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794255.mp4
-Queenmaker: Criando uma It Girl	dub=22:409079,26:409079
+Queenmaker: Criando uma It Girl	dub=22:409079,26:409079	leg=18:1109714.mp4?lang=leg
 Queens	dub=22:109145,26:109145,32:19016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776697.mp4
 Queens Of The Stone Age: Glastonbury 2023	dub=22:200990,26:200990
 Queer	dub=22:305585,26:305585,32:87410	leg=32:87410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792033.mp4
@@ -304,6 +304,7 @@ Quem Vê Cara Não Vê Coração	dub=22:350946,22:350945,26:350946,26:350945,32:
 Quem Você Levaria para uma Ilha Deserta? (2019)	dub=18:586333,20:287114,22:22079,26:22079,32:19038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776905.mp4
 Quem Você Pensa que Sou (2019)	dub=18:544404,20:40792,22:35967,26:35967,32:31002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779642.mp4
 Quentin Tarantino: Os Oito Primeiros (2019)	dub=18:631143,22:67500,26:67500
+Quer Que Eu Saia?	dub=18:1437926
 Querem Acabar Comigo (2005)	dub=18:11637,20:2682,22:392618,22:392617,26:392618,26:392617,32:312000,32:312024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800783.mp4	leg=32:312024,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801048.mp4
 Querência (2019)	dub=18:576079,20:42492,22:251186,22:96875,26:251186,26:96875,32:30997,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779617.mp4
 Querendo ou Não	dub=22:401162,26:401162	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802415.mp4

@@ -343,6 +343,7 @@ Nasce Uma Estrela [3111]	dub=18:3111,22:376925,22:376924,26:376925,26:376924,32:
 Nasce uma Estrela (2018)	dub=20:239734,20:270100
 Nasce uma Estrela 4K	dub=22:362247,22:21493,26:362247,26:21493,32:57163,32:57168
 Nascer (2023)	dub=18:1516698,20:227983,32:46490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783132.mp4	leg=32:59465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786244.mp4
+Nascer: Parto Humanizado no Brasil	dub=18:1847321
 Nascida para Cantar	dub=22:288368,22:288366,26:288368,26:288366,32:57170,32:28289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785550.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778743.mp4	leg=32:79985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790656.mp4
 Nascida para Cantar 4K	dub=22:288367,26:288367,32:57170
 Nascida para Você	dub=22:373333,26:373333,32:251704	leg=32:251704,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795093.mp4
@@ -466,7 +467,7 @@ Navio dos Amaldiçoados (2024)	dub=18:1251973,20:249095,22:341042,22:341041,26:3
 Navio Fantasma (2002)	dub=18:9645,20:281293,22:21766,26:21766,32:49924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783774.mp4
 Nayanthara Além do Conto de Fadas	dub=18:1382447,22:392303,22:295711,26:392303,26:295711,32:80177	leg=32:80177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790276.mp4
 NAZA	dub=22:408090,26:408090	leg=18:1755291.mp4?lang=leg
-Nazaré: Do Verde Ao Barro	dub=22:408342,26:408342
+Nazaré: Do Verde Ao Barro	dub=18:1010715,22:408342,26:408342
 Nazis and the Space Race	dub=32:306389	leg=32:306389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799523.mp4
 Nazistas no Centro da Terra	dub=18:100089
 Ne Zha 2 O Renascer da Alma (2025)	dub=18:980477,20:280263,22:356903,22:356902,26:356903,26:356902,32:300783,32:57174,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796639.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785582.mp4	leg=18:980477.mp4?lang=leg,32:80187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790338.mp4
@@ -592,7 +593,7 @@ Ninguem Entra Ninguem Sai (2017)	dub=18:435803,22:138898,26:138898
 Ninguém Merece, Frida (2016)	dub=18:375794,20:306493,22:398527,26:398527	leg=18:375794.mp4?lang=leg
 Ninguém Mexe com a Vovó (2024)	dub=18:1146239,20:301482,22:385845,22:385844,26:385845,26:385844,32:308101,32:308163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800152.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800201.mp4	leg=32:308127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799968.mp4
 Ninguém Morre em Lily Dale	dub=22:343044,22:343043,26:343044,26:343043,32:80280	leg=32:80280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790661.mp4
-Ninguém Nunca Vai Te Amar Como Eu Te Amo	dub=22:408343,26:408343
+Ninguém Nunca Vai Te Amar Como Eu Te Amo	dub=18:1178582,22:408343,26:408343
 Ninguém Pode Saber	dub=18:2517
 Ninguém Precisa Acreditar em Mim	dub=22:229172,22:229143,26:229172,26:229143,32:17158,32:80290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776121.mp4	leg=32:80290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790688.mp4
 Ninguém Precisa Acreditar em Mim (2023)	dub=20:173064
@@ -645,7 +646,7 @@ No Cair da Noite	dub=22:104422,26:104422,32:45050,http://encontreaquix.org:80/mo
 No Caminho (2026)	dub=18:1517123,20:305847,22:395209,22:395208,26:395209,26:395208,32:314455,32:314665,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801238.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801685.mp4	leg=32:314529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801330.mp4
 No Caminho da Cura	dub=18:869623,22:140709,22:140702,26:140709,26:140702,32:80350	leg=32:80350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790521.mp4
 No Caminho da Ursa Polar (2022)	dub=20:121132
-No Campo das Paixões	dub=22:408362,22:408361,26:408362,26:408361
+No Campo das Paixões	dub=18:17044,22:408362,22:408361,26:408362,26:408361
 No Céu da Pátria Nesse Instante (2025)	dub=18:1212908,20:283013,22:363185,26:363185,32:53468
 No Coração da Escuridão (2018)	dub=18:458737,22:21634,26:21634,32:45055,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782656.mp4
 No Coração de Nashville	dub=18:1543469,22:404325,22:404322,26:404325,26:404322,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085580.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806287.mp4	leg=18:1543469.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806302.mp4
@@ -782,7 +783,7 @@ Noite dos Desaparecidos (2023)	dub=18:1066376,20:268068,22:337407,22:337406,26:3
 Noite e Dia - Lima Barreto, Obra & Vida	dub=22:247319,26:247319
 Noite Escura da Alma	dub=18:606833,22:362609,26:362609,32:53428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784857.mp4
 Noite Infeliz	dub=22:188312,22:188310,26:188312,26:188310,32:57201,32:5299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785338.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804020.mp4	leg=32:80483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790673.mp4
-Noite Infeliz (2022)	dub=20:239345,20:150982	leg=20:158077
+Noite Infeliz (2022)	dub=20:150982	leg=20:158077
 Noite Infeliz 4K	dub=22:188314,26:188314,32:57201
 Noite Interminável	dub=18:40821,22:309717,22:309716,26:309717,26:309716,32:45079,32:80493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782805.mp4	leg=32:80493,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790723.mp4
 NOITE, MENTIRAS E DESTINO	dub=32:302015	leg=32:302015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797861.mp4
@@ -912,7 +913,7 @@ Nosso Sonho (2023)	dub=18:947457,20:173067,22:228039,26:228039,32:38678,http://e
 Nosso Último Verão (2019)	dub=18:502292,20:286683,22:22489,26:22489,32:17248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776370.mp4
 Nosso Verão (2020)	dub=18:588656,20:113101,22:150716,22:150715,26:150716,26:150715,32:28405,32:80602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778781.mp4	leg=32:80602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790698.mp4
 Nosso Verão Daria um Filme	dub=18:1157023,22:314597,26:314597,32:80608	leg=32:80608,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790743.mp4
-Nossos Amantes	dub=22:408349,22:408348,26:408349,26:408348
+Nossos Amantes	dub=18:381707,22:408349,22:408348,26:408349,26:408348
 Nossos Fantasmas (2021)	dub=18:856396,20:232922,22:256339,22:256338,26:256339,26:256338,32:28395,32:80606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779102.mp4	leg=32:80606,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790722.mp4
 Nossos Sonhos de Marte (2022)	dub=18:767825,22:156675,22:156672,26:156675,26:156672,32:17259,32:80614,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776462.mp4	leg=20:158080,32:80614,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790765.mp4
 Nossos Tempos (2025)	dub=18:1426680,20:263028,22:328103,22:328102,26:328103,26:328102,32:311823,32:42324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800640.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782238.mp4	leg=32:80620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790824.mp4

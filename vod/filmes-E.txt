@@ -203,7 +203,7 @@ ELA ERA DOCE DEMAIS PARA ELE	dub=32:302554	leg=32:302554,http://encontreaquix.or
 ELA ERA MINHA CHEFE	dub=32:302556	leg=32:302556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798759.mp4
 Ela Escolhe Perdoar (2025)	dub=18:1587195,20:298945,22:381076,22:381075,26:381076,26:381075,32:301377,32:306307,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797169.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799278.mp4	leg=32:301085,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797066.mp4
 Ela Foi Embora	dub=22:389540,26:389540
-Ela Luta Sumô (2018)	dub=18:587385,20:42662,22:344502,22:344501,26:344502,26:344501,32:71028	leg=32:71028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788554.mp4
+Ela Luta Sumô (2018)	dub=18:587385,22:344502,22:344501,26:344502,26:344501,32:71028	leg=32:71028,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788554.mp4
 Ela me Ensinou a Amar	dub=22:288571,26:288571,32:71043	leg=32:71043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788641.mp4
 Ela Morre Amanhã (2020)	dub=18:664297,20:65470,20:42574	leg=20:154836
 ELA NAO PERDOA TRAICAO	dub=32:301513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797364.mp4
@@ -417,6 +417,7 @@ Em Nome do Pai (2020)	dub=18:770428	leg=20:154861,20:154852
 Em Nome do Rei 2 Entre Dois Mundos	dub=18:80410,22:376313,22:376312,26:376313,26:376312,32:253409,32:253425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804611.mp4	leg=32:253425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795514.mp4
 Em Nome do Rei (2007)	dub=18:2312,20:303796
 Em Nome do Rei: A Última Missão (2014)	dub=18:252360,20:303797
+Em Orbita	dub=18:1653339
 Em Outra Vida (2014)	dub=18:302036,20:284600,22:133077,26:133077,32:41913,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782107.mp4
 Em Outras Dimensões	dub=18:1124509,22:406382,22:406381,26:406382,26:406381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085597.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085612.mp4
 Em Outros Tempos (2023)	dub=18:958340,20:157953,22:210528,22:210526,26:210528,26:210526,32:55730,32:25668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785152.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778669.mp4	leg=32:71226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788412.mp4
@@ -617,7 +618,7 @@ Enjaulado	dub=22:169751,22:169729,26:169751,26:169729,32:48643,32:71459,http://e
 Enjaulado (1997)	dub=20:152925	leg=18:265569.mp4?lang=leg
 Enjaulado (2022)	dub=20:128722
 Enola Holmes 2 (2022)	dub=18:829280,20:145438,22:178841,22:178812,26:178841,26:178812,32:14898,32:71465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775769.mp4	leg=32:71465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788476.mp4
-Enola Holmes (2020)	dub=18:497582,20:239343,20:65086,22:73270,26:73270,32:25725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778452.mp4
+Enola Holmes (2020)	dub=18:497582,20:65086,22:73270,26:73270,32:25725,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778452.mp4
 Enola Holmes 3 (2026)	dub=18:1202033,20:301180,22:385687,22:385686,26:385687,26:385686,32:308086,32:308087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799828.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799859.mp4	leg=32:308119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800179.mp4
 Enola Holmes 3 4K	dub=22:385740,22:385736,26:385740,26:385736,32:308086,32:308087
 Enquanto a Cidade Dorme	dub=18:524659,22:326987,22:326986,26:326987,26:326986,32:21348,32:71474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777311.mp4	leg=32:71474,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788579.mp4
@@ -863,7 +864,7 @@ Escobar: A Traição (2017)	dub=18:425336,22:20979,26:20979,32:25825,http://enco
 Escobar Paraiso Perdido (2014)	dub=18:255343
 Escola Base: Um Repórter Enfrenta o Passado (2022)	dub=18:1045533,20:145757
 Escola da Fraude O Escândalo da Bishop Sycamore	dub=22:246170,26:246170,32:71763	leg=18:1070807.mp4?lang=leg,32:71763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788535.mp4
-Escola da Máfia (2021)	dub=18:751862,20:261499,22:323717,22:323716,26:323717,26:323716,32:14963,32:14968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775571.mp4	leg=32:14968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775591.mp4
+Escola da Máfia (2021)	dub=18:751862,22:323717,22:323716,26:323717,26:323716,32:14963,32:14968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775571.mp4	leg=32:14968,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775591.mp4
 Escola da Morte (2018)	dub=18:457943,20:152931,22:22887,26:22887,32:48677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783491.mp4
 Escola da Vida	dub=18:35320,22:361828,26:361828,32:52975,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784471.mp4
 Escola de Aeromoças	dub=18:51743
@@ -1130,6 +1131,7 @@ Eu Aceito (2021)	dub=18:835385,20:248590
 Eu Acidentalmente Roubei O Primeiro Beijo Do Badboy	dub=32:303211	leg=32:303211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798984.mp4
 Eu Acredito (2017)	dub=18:499338,20:2292,22:33373,26:33373,32:40798,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805360.mp4
 Eu Acredito em Conto de Fadas (2022)	dub=18:932288,20:125283,22:200985,26:200985,32:15059,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775860.mp4
+Eu Ainda Existo	dub=18:1428282
 Eu Ainda Sei o Que Vocês Fizeram no Verão Passado	dub=18:3600,22:130258,26:130258,32:48753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783760.mp4
 Eu Ainda Sei o Que Vocês Fizeram no Verão Passado (1998)	dub=20:152941
 Eu Antes de Mim (2026)	dub=18:1616674,20:302937,22:387409,22:387408,26:387409,26:387408,32:309047,32:309057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800202.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800303.mp4	leg=32:309050,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800381.mp4
@@ -1248,6 +1250,7 @@ Eu Tenho Tourette, Mas Tourette Não Me Tem	dub=22:358883,22:358882,26:358883,26
 Eu,Tonya (2017)	dub=18:389015,22:20983,26:20983,32:25961,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778419.mp4
 Eu Traidor (2022)	dub=18:790226,20:143429,22:175814,22:175813,26:175814,26:175813
 Eu, Tu, Eles	dub=22:400042,26:400042
+Eu Vi Azul	dub=18:1412891
 Eu Vi o Brilho da TV (2024)	dub=18:858017,20:246277,22:279172,22:279170,26:279172,26:279170,32:55812,32:48768,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785321.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783903.mp4	leg=32:72046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788658.mp4
 Eu Vi o Brilho da TV 4K	dub=22:279171,26:279171,32:55812
 Eu Vi o Diabo	dub=22:307736,26:307736,32:72048	leg=18:49797.mp4?lang=leg,32:72048,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788680.mp4

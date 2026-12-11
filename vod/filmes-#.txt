@@ -519,7 +519,6 @@ A Última Sessão de Freud 4K	dub=22:265887,26:265887,32:54343
 666 - O Filho do Mal	dub=18:42289
 211 - O Grande Assalto (2018)	dub=18:500919,20:1876,32:1462,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803194.mp4
 “O Morro dos Ventos Uivantes” 4K	dub=22:372425,26:372425,32:250916
-O último Andar	dub=22:408347,26:408347
 O Último Duelo 4K	dub=22:142042,26:142042,32:57770
 O Último Gigante 4K	dub=22:391565,26:391565,32:311326
 O Último Nascer do Sol 4K	dub=22:394284,26:394284,32:313701

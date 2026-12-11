@@ -83,6 +83,7 @@ Harry Quer Casar	2026	0	8
 Harukana Receive		0	12
 Harutora-kun	2026	0	5
 Hataraku Maou-sama!		0	33
+Hate Me Love Me		0	3
 Hatena☆Illusion		0	12
 Haters Back Off	2016	0	16
 Hatfields & McCoys		0	3
@@ -97,7 +98,7 @@ Hayat Bazen Tatlıdır	2016	0	26
 Hayate No Gotoku		0	46
 He-Man e Os Defensores do Universo		0	130
 He-Man e Os Defensores do Universo	1983	0	130
-He-Man e os Mestres do Universo	2002	0	26
+He-Man e os Mestres do Universo	2002	1	26
 Headhunted to Another World From Salaryman to Big Four		1	12
 Headspace - Guia para Dormir Melhor		1	7
 Headspace - Guia para Dormir Melhor	2021	1	7
@@ -197,7 +198,7 @@ High Fidelity		1	10
 High Guardian Spice (2021)		1	12
 High Maintenance		1	25
 High School DxD	2012	1	53
-High School Musical: A Série: O Musical	2019	1	38
+High School Musical: A Série: O Musical	2019	2	38
 High School Musical: A Série: O Musical: Cante Com A Gente		2	10
 High School of the Dead	2010	2	10
 High Score		2	6
@@ -297,7 +298,7 @@ Homem de Ferro e seus Amigos Incríveis		2	7
 Homem de Ferro e seus Amigos Incríveis	2025	2	7
 Homem de Ferro: Série Animada		2	52
 Homem do Lixo - Cop Adam		2	30
-Homem em Chamas	2026	2	7
+Homem em Chamas	2026	3	7
 Homem Formiga Curtas		3	6
 Homem Interior		3	4
 Homem-Pipa: Já É!	2024	3	10
@@ -397,7 +398,7 @@ House of Hammer: Segredos de Família		3	3
 House of Lies		3	58
 House of Lies Casa de Mentiras		3	58
 House of Ninjas		3	8
-House of Ninjas	2024	3	8
+House of Ninjas	2024	4	8
 House of the Owl		4	7
 House of the Owl	2024	4	5
 HouseBroken		4	30

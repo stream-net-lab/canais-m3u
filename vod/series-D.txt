@@ -57,7 +57,7 @@ Dario Gomez El rey del despecho		0	45
 Dark	2017	0	26
 Dark Gathering		0	25
 Dark Hole		0	12
-DARK MACHINE THE ANIMATION (2026)		0	7
+DARK MACHINE THE ANIMATION		0	8
 Dark Matter		0	39
 Dark Moon The Blood Altar		0	12
 DARK MOON: THE BLOOD ALTAR	2026	0	12
@@ -413,7 +413,7 @@ Diários de Quarto: Lentes Que Revelam		4	6
 Diários de Quarto: Lentes Que Revelam	2022	4	6
 Diários de um Robô-Assassino	2025	4	10
 Diários de um Vampiro	2009	4	173
-Diários de uma Apotecária	2023	4	61
+Diários de uma Apotecária	2023	4	66
 Diarra de Detroit		4	16
 Diarra de Detroit	2024	4	16
 Dias de Golfe		4	16
@@ -738,7 +738,7 @@ Duas Caras	2007	7	168
 Duas Covas		7	3
 Duas Covas	2025	7	3
 Duas Garotas em Apuros		7	137
-Duas Garotas Em Apuros Dublado		7	137
+Duas Garotas Em Apuros Dublado		7	138
 Duas Mulheres Duas Vidas		7	255
 Duas Semanas		7	16
 Duas Sonatas		7	5

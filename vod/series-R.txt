@@ -73,6 +73,8 @@ Ratched		0	8
 Ratinho Sem Filtro		0	3
 Rattan		0	31
 Raul Seixas: Eu Sou	2025	0	8
+Rauls		0	8
+Rauls	2026	0	8
 Ravalear	2026	0	6
 Rave Master		0	51
 Raven of the Inner Palace		0	13
@@ -96,14 +98,15 @@ Real Madrid Ate o Fim		0	3
 Real Time with Bill Maher		0	8
 Realeza		0	8
 Realeza	2025	0	8
-Reality Z		0	10
-Rearrange		0	10
+Reality Z		1	10
+Rearrange		1	10
 Rebel		1	10
 Rebelde		1	440
 Rebelde [46154]		1	474
 Rebelde	2022	1	6
 Rebelde Brasil		1	405
 Rebelde (Globoplay)		1	215
+Rebelião		1	6
 Reboot		1	8
 ReBoot	1994	1	8
 Reboot	2022	1	8
@@ -133,7 +136,7 @@ Red Eye		1	12
 Red Eye	2024	1	6
 Red Light		1	10
 Red Oaks		1	26
-Red River	2026	1	22
+Red River	2026	1	23
 Red Rose		1	8
 Rede de Escuridão		1	7
 Redescobrindo o Amor		1	12
@@ -195,9 +198,9 @@ Reinos de Fogo		1	14
 Reinos Ocultos da África		1	6
 Reis		1	377
 Reis	2022	1	294
-Reis de Joanesburgo		1	21
-Reis do Crime		1	4
-Relatos do Front A Outra Face do Cartao Postal		1	4
+Reis de Joanesburgo		2	21
+Reis do Crime		2	4
+Relatos do Front A Outra Face do Cartao Postal		2	4
 Release that Witch		2	8
 Release the Spyce		2	11
 Relembre		2	5
@@ -210,6 +213,7 @@ Ren e Stimpy	1991	2	16
 Ren Faire	2024	2	3
 Ren Yu	2026	2	17
 Renai Flops		2	12
+Renascendo Como Novato		2	12
 Renascendo Rico		2	16
 Renascer		2	216
 Renascer	2024	2	100
@@ -294,10 +298,10 @@ Rick and Morty The Anime		2	10
 Rick e Morty		2	91
 Rick e Morty	2013	2	29
 Rick e Morty/Rick and Morty	2013	2	91
-Ricos		2	6
-Ricos	2022	2	6
-Ricos e Pobres - Zengin ve Yoksul		2	8
-Ridley Jones		2	11
+Ricos		3	6
+Ricos	2022	3	6
+Ricos e Pobres - Zengin ve Yoksul		3	8
+Ridley Jones		3	11
 Ridley Jones: A Guardiã do Museu	2021	3	16
 Rigo		3	12
 Rikei ga Koi ni Ochita no de Shoumei shitemita		3	12
@@ -394,10 +398,10 @@ Ron Kamonohashis Forbidden Deductions		3	26
 Ronaldinho Gaúcho	2026	3	3
 Rooftop Prince		3	20
 Rookie Blue		3	74
-Rookie Blue	2010	3	74
-Rookie Cops: Os Novatos		3	16
-Rookie Cops: Os Novatos	2022	3	16
-Room 104		3	46
+Rookie Blue	2010	4	74
+Rookie Cops: Os Novatos		4	16
+Rookie Cops: Os Novatos	2022	4	16
+Room 104		4	46
 Room Camp		4	12
 Roommates of Poongduck 304		4	8
 Roosevelt: Um Capítulo na História Americana		4	3

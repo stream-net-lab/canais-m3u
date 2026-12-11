@@ -85,6 +85,7 @@ Danger Close The Battle of Long Tan Legendado	leg=22:30613,26:30613,32:69121,htt
 Danger on Party Island	dub=18:1262914	leg=18:1262914.mp4?lang=leg
 Dangerous (2022)	leg=20:154749
 Dangerous Snow Day	leg=18:914827.mp4?lang=leg
+Daniel e a Fornalha Ardente	dub=18:1706702
 Daniel Isn't Real	dub=18:537788
 Daniel na Cova dos Leões	dub=18:152801
 Daniela Forever	dub=18:1084440,22:404289,22:404287,26:404289,26:404287,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806394.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806419.mp4	leg=18:1084440.mp4?lang=leg,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788028.mp4
@@ -255,7 +256,7 @@ De Volta ao Espaço (2022)	dub=18:950445
 De Volta ao Fundo do Mar	dub=18:137200
 De Volta ao Início	dub=18:1143183,22:254780,26:254780,32:69361	leg=18:1143183.mp4?lang=leg,32:69361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788156.mp4
 De Volta ao Jardim Secreto	dub=18:29941,22:111586,26:111586,32:33780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780182.mp4
-De Volta ao Jogo (2014)	dub=18:245891,20:239419,32:302945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799036.mp4
+De Volta ao Jogo (2014)	dub=18:245891,32:302945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799036.mp4
 De Volta ao Mar (2024)	dub=18:785542,20:255457,22:312297,22:312296,26:312297,26:312296,32:25166,32:69356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778131.mp4	leg=20:261332,32:69356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788132.mp4
 De Volta ao meu Brilho	dub=32:303277	leg=32:303277,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799177.mp4
 De Volta ao Meu Coração	dub=18:1175697,22:377813,22:377812,26:377813,26:377812,32:254668,32:254736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796014.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796351.mp4	leg=32:254647,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795765.mp4
@@ -897,7 +898,7 @@ Diamante de Sangue (2006)	dub=20:238371
 Diamante Negro (2025)	dub=18:1091862,20:304957,22:393782,22:393781,26:393782,26:393781,32:313409,32:313415,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800964.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801137.mp4	leg=32:313363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800903.mp4
 Diamantes	dub=22:366512,26:366512,32:97260	leg=32:97260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794244.mp4
 Diamantes do Caos (2023)	dub=18:1179061,20:159817,22:221011,22:221010,26:221011,26:221010,32:25319,32:70120,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778368.mp4	leg=32:70120,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788318.mp4
-Diamantes Roubados: O Golpe do Século (2025)	dub=18:1513598,20:268675,22:338671,22:338670,26:338671,26:338670,32:311821,32:70136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800564.mp4	leg=32:70136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788538.mp4
+Diamantes Roubados: O Golpe do Século (2025)	dub=18:1513598,22:338671,22:338670,26:338671,26:338670,32:311821,32:70136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800564.mp4	leg=32:70136,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788538.mp4
 Diamantes Roubados O Golpe do Século 4K	dub=22:391697,26:391697,32:311821
 Diamantino (2018)	dub=20:2286
 Diana A Eterna Princesa	dub=22:185186,22:185167,26:185186,26:185167,32:70125	leg=32:70125,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788472.mp4
@@ -1432,7 +1433,7 @@ Dra. Sandra Lee Um Natal sem Cravos	dub=18:1062294,22:292835,22:292828,26:292835
 Drácula (1931)	dub=18:33521,20:152913
 Drácula (2000)	dub=18:138
 Dracula: A História Nunca Contada (2014)	dub=18:49017,20:2963,22:21292,26:21292,32:33834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780121.mp4
-Drácula: A Última Viagem do Deméter (2023)	dub=18:635910,20:239356,20:159649,22:217280,22:212422,26:217280,26:212422,32:55629,32:48576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785334.mp4	leg=32:70695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788282.mp4
+Drácula: A Última Viagem do Deméter (2023)	dub=18:635910,20:159649,22:217280,22:212422,26:217280,26:212422,32:55629,32:48576,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785334.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783628.mp4	leg=32:70695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788282.mp4
 Drácula A Última Viagem do Deméter 4K	dub=22:217278,26:217278,32:55629
 Drácula de Bram Stoker (1992)	dub=18:6114,20:152914,22:278105,26:278105,32:48571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783598.mp4
 Drácula – Ele Ainda Está Vivo (2022)	dub=18:928015,20:152915,20:151937,22:193258,22:193257,26:193258,26:193257,32:48581,32:70719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783653.mp4	leg=32:70719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788417.mp4
@@ -1536,6 +1537,7 @@ Drone (2017)	dub=18:452068,20:287510,22:329608,22:329607,26:329608,26:329607,32:
 Drones (2018)	dub=18:522882,22:23723,26:23723,32:33848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780236.mp4
 Drop: Ameaça Anônima (2025)	dub=18:1249213,20:260906,22:321373,22:321372,26:321373,26:321372,32:55613,32:44435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785239.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782685.mp4	leg=20:261460,32:70688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788226.mp4
 Drop Ameaça Anônima 4K	dub=22:321371,26:321371,32:55613
+Drops From Hell	dub=18:1395396
 Drugstore Cowboy	dub=18:476
 Drugstore June	dub=22:275500,26:275500,32:70693	leg=32:70693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788255.mp4
 Druk: Mais uma Rodada (2020)	dub=18:580175,20:42291,22:394503,22:102643,26:394503,26:102643,32:14712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775557.mp4
@@ -1608,14 +1610,13 @@ Dummie A Múmia e a Tumba de Achnetut (2017)	dub=18:476792,22:25482,26:25482,32:
 Duna	dub=20:126618,32:55642,32:3397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784965.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803700.mp4	leg=32:70759,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788217.mp4
 Duna [1464568]	dub=18:1464568,22:357566,22:357565,26:357566,26:357565,32:3397,32:70759
 Duna (2021)	dub=18:438631,20:72902.mkv	leg=20:154808
-Duna - 2021 -	leg=20:74115
 Duna 4K	dub=22:134096,26:134096,32:55642
 Duna: Parte Dois (2024)	dub=18:693134,20:239639,20:232927,22:314462,22:314460,26:314462,26:314460,32:40588,32:35765,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780779.mp4	leg=18:693134.mp4?lang=leg,32:40601
 Duna Parte Dois 4K	dub=22:314461,22:256618,26:314461,26:256618,32:40588
 Dűne (2020)	leg=20:154816
 Dune Drifter	dub=18:744738	leg=18:744738.mp4?lang=leg
 Dungeons & Dragons: A Aventura Começa Agora	dub=18:11849
-Dungeons & Dragons: Honra Entre Rebeldes (2023)	dub=18:493529,20:239357,20:151943,22:194081,22:194080,26:194081,26:194080,32:55652,32:11951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785026.mp4	leg=20:154809,32:70764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788247.mp4
+Dungeons & Dragons: Honra Entre Rebeldes (2023)	dub=18:493529,20:151943,20:151729,22:194081,22:194080,26:194081,26:194080,32:55652,32:11951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785026.mp4	leg=20:154809,32:70764,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788247.mp4
 Dungeons & Dragons Honra Entre Rebeldes 4K	dub=22:194158,26:194158,32:55652
 Dunki	dub=22:249251,22:249250,26:249251,26:249250,32:25527,32:70770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778324.mp4	leg=32:70770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788274.mp4
 Dunki (2023)	dub=20:220867

@@ -208,7 +208,7 @@ São Ateu (2022)	dub=18:1008554,20:283702,22:254861,26:254861,32:39327,http://en
 São Filipe Néri - Prefiro o Paraíso	dub=18:121576,22:363914,26:363914,32:53727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784787.mp4
 São Miguel Arcanjo - O Anjo Maior	dub=18:1011098,22:347186,22:347185,26:347186,26:347185,32:90608	leg=32:90608,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792969.mp4
 Sapatinho Vermelho e os Sete Anões (2019)	dub=18:486589,20:42508,22:97210,26:97210,32:11131,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774886.mp4	leg=20:158339
-Sapato 36	dub=22:408356,26:408356
+Sapato 36	dub=18:1006740,22:408356,26:408356
 SAQUON	dub=22:347699,26:347699,32:88796	leg=18:1540867.mp4?lang=leg,32:88796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792261.mp4
 Sargento Getúlio	dub=22:384246,22:376333,26:384246,26:376333,32:253437,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795483.mp4
 Sargento Stubby Um Heroi Americano	dub=22:48210,26:48210,32:11126,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774856.mp4
@@ -1306,6 +1306,7 @@ Sobrenatural: Capítulo 2 (2013)	dub=18:91586,20:268663,22:122902,26:122902,32:5
 Sobreviva a Noite (2019)	dub=18:605368,20:2357,22:31909,26:31909,32:46052,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783046.mp4
 Sobreviva ao Jogo (2021)	dub=18:787310
 Sobreviva ou Morra Tentando (2021)	dub=18:629017,20:74007,22:120680,22:120657,26:120680,26:120657,32:7327,32:89863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804590.mp4	leg=20:158371,32:89863,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792642.mp4
+Sobrevivênc.IA	dub=18:1366242
 Sobrevivência (2026)	dub=18:1236045,20:307701,22:400163,22:391641,26:400163,26:391641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805582.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802171.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802729.mp4
 Sobrevivência 4K	dub=22:400227,22:400225,26:400227,26:400225
 Sobrevivendo ao Inferno	dub=18:293633
@@ -1898,7 +1899,7 @@ Super Deluxe - Onde as Vidas se Cruzam	dub=18:432011
 Super Fly (1972)	dub=20:2162
 Super Happy Forever	dub=22:332853,26:332853,32:90460	leg=32:90460,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792817.mp4
 Super-Herói: O Filme (2008)	dub=18:11918,20:2701,22:95923,26:95923,32:19609,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777027.mp4
-Super-Heróis	dub=22:408360,22:408359,26:408360,26:408359
+Super-Heróis	dub=18:1048953,22:408360,22:408359,26:408360,26:408359
 Super-Heróis: A Liga da Injustiça	dub=18:13805
 Super-Heróis do Oeste	dub=18:41841
 Super/Man: A História de Christopher Reeve (2024)	dub=22:294175,26:294175	leg=20:252803

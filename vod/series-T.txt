@@ -61,7 +61,7 @@ Taste the Nation with Padma Lakshmi		0	24
 TASUKETSU -Fate of the Majority		0	22
 Tatami: Uma Viagem no Tempo	2022	0	6
 Tatsuki Fujimoto 17-26	2025	0	8
-Tatsuki Um Professor Bonzinho Demais	2026	0	8
+Tatsuki Um Professor Bonzinho Demais	2026	0	10
 Tattoo Fail		0	6
 Taxista		0	48
 Taxitramas		0	12
@@ -101,7 +101,7 @@ Tem que Suar		0	35
 Temperature of Love		1	40
 Tempero do Amor	2026	1	8
 Tempestade de Andorinhas - Kirlangic Firtinasi		1	7
-Tempestade de Emoções		1	12
+Tempestade de Emoções		1	13
 Tempestades Implacáveis (2020)		1	6
 Templários		1	18
 Tempo de Amar		1	148
@@ -439,7 +439,7 @@ The L Word		4	70
 The L Word- Generation Q		4	18
 The L Word: Geração Q		4	8
 The Lady and the Dale		4	4
-The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	9
+The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	10
 The Land Of Warriors		4	38
 The Last Kingdom	2015	4	46
 The Last Oath	2026	4	24
@@ -662,7 +662,7 @@ The Witcher: A Origem	2022	6	4
 The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat		6	4
 The World Ends With You The Animation		6	12
 The World of GOLDEN EGGS		6	11
-The World's Strongest Witch	2026	6	9
+The World's Strongest Witch	2026	6	10
 The Wrong Way to Use Healing Magic		6	13
 The Wrong Way to Use Healing Magic	2024	6	8
 The Yakuza Boss’s Beloved	2025	6	8
@@ -703,6 +703,7 @@ Tieta		7	294
 TIGER & BUNNY		7	45
 Tigue e Lupa: Os Detetives		7	20
 Timão e Pumba	1995	7	100
+Timberlake		7	2
 Time		7	8
 Time Between Dog and Wolf		7	16
 Time Patrol Bon		7	24
@@ -797,7 +798,7 @@ Tomo-chan Is a Girl!		7	13
 Tomo-chan Is a Girl!	2023	7	13
 Tomodachi Game		7	12
 Tonagura		7	13
-Tonari no Kyuuketsuki-san		7	12
+Tonari no Kyuuketsuki-san		8	12
 Tonari no Yokai-san		8	13
 Tonikaku Kawaii		8	12
 TONIKAWA: Over The Moon For You	2020	8	26
@@ -897,7 +898,7 @@ Trato Feito	2009	8	20
 Trato Feito: Pé Na Estrada	2022	8	8
 Travelers		8	32
 Travessia		8	258
-Travessuras da Menina Ma		8	20
+Travessuras da Menina Ma		9	20
 Treadstone		9	10
 Treadstone	2019	9	10
 Treasure & Dirt (2026)		9	1
@@ -938,6 +939,7 @@ TRIGUN STAMPEDE	2023	9	24
 Trillion Game		9	26
 Trinity		9	7
 Trinity Blood		9	22
+Trinity Seven		9	12
 Trinta e Nove		9	12
 Trinta e Nove	2022	9	12
 Trinta,Mas Dezessete		9	16
@@ -996,8 +998,8 @@ Tudo é Justo	2025	9	17
 Tudo Igual… SQN		9	18
 Tudo Igual… SQN	2022	9	18
 Tudo leva a Merdenburgo		9	9
-Tudo na Panela		9	10
-Tudo Novo de Novo		9	12
+Tudo na Panela		10	10
+Tudo Novo de Novo		10	12
 Tudo ou Nada: Juventus		10	8
 Tudo ou nada: Seleçao Brasileira		10	5
 Tudo ou Nada: Tottenham Hotspur		10	9
@@ -1008,7 +1010,7 @@ Tudo pra Ontem	2023	10	8
 Tudo que amamos		10	8
 Tudo Sob Controle		10	4
 Tudo Sobre os Washingtons		10	10
-Tulsa King	2022	10	37
+Tulsa King	2022	10	38
 Túmulos que Falam		10	3
 Tune In to the Midnight Heart		10	12
 Túnel do Amor		10	73

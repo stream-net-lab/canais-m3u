@@ -23,6 +23,7 @@ Kaiju No. 8: Missão de Reconhecimento (2025)	dub=18:1326106,20:266889,32:9723,h
 Kairo	leg=18:27324.mp4?lang=leg
 Kaiser: O Jogador De Futebol Que Nunca Jogou	dub=18:520330,22:185820,26:185820
 Kakegurui	dub=18:564251
+Kalakal	leg=18:1476292.mp4?lang=leg
 Kalashnikov	dub=22:82498,26:82498,32:76226	leg=18:399621.mp4?lang=leg,32:76226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789616.mp4
 Kaleb - O Cão Herói	dub=18:718235
 Kali Anjo Vingador (2024)	dub=18:1108354,20:239741,20:238619,22:263726,22:263724,26:263726,26:263724,32:56533,32:4475,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785320.mp4	leg=32:76237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789677.mp4
@@ -187,6 +188,7 @@ Kiss the Cook (2021)	leg=20:155918
 Kissufim	dub=22:282090,26:282090,32:76432	leg=18:1225950.mp4?lang=leg,32:76432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789592.mp4
 Kite	leg=18:18881.mp4?lang=leg
 KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,22:299622,26:299622,32:76439	leg=18:1189199.mp4?lang=leg,32:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4
+Klara e o Sol	dub=18:858035
 Klaus (2019)	dub=18:508965,20:293847,22:30651,26:30651,32:9745,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4
 Klondike - A Guerra na Ucrânia	leg=18:913760.mp4?lang=leg
 KM17	dub=18:1321549,22:311098,26:311098,32:76434	leg=32:76434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789625.mp4

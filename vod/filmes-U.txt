@@ -931,7 +931,7 @@ Uma Emboscada para o Rei (2022)	dub=18:991247,20:288760,32:251447,http://encontr
 Uma Entrega do Bebe ao Bilionario	dub=32:302991,32:303145,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799093.mp4	leg=32:303145,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799298.mp4
 Uma Entrega para o Natal	dub=18:737777,22:181446,22:181429,26:181446,26:181429,32:40460,32:94268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781664.mp4	leg=32:94268,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793593.mp4
 Uma Equipe Boa pra Cachorro	dub=18:876487,22:361355,22:361354,26:361355,26:361354,32:1264,32:94263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795845.mp4	leg=32:94263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793695.mp4
-Uma Equipe Muito Especial	dub=22:408364,22:408363,26:408364,26:408363
+Uma Equipe Muito Especial	dub=18:11287,22:408364,22:408363,26:408364,26:408363
 Uma Escola Atrapalhada (1990)	dub=18:144060,20:62653,22:333305,22:315689,26:333305,26:315689,32:20555,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777028.mp4
 Uma Escolha pela Vida (2025)	dub=18:883954,20:262545,22:325026,22:325025,26:325026,26:325025,32:35320,32:94247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780518.mp4	leg=32:94247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793645.mp4
 UMA ESCOLHA QUE CONDENA AMOR A MORTE	dub=32:301824	leg=32:301824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797808.mp4

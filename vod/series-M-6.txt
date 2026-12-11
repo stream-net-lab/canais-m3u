@@ -1111,8 +1111,11 @@
 5	21	dub	23:147295,27:147295,33:214594,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2941135.mp4
 @Michael Jackson: A História
 1	1	dub	33:308017,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033331.mp4
+1	1	leg	19:317555/1/1.mp4?lang=leg
 1	2	dub	33:308018,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033332.mp4
+1	2	leg	19:317555/1/2.mp4?lang=leg
 1	3	dub	33:308019,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3033333.mp4
+1	3	leg	19:317555/1/3.mp4?lang=leg
 1	4	dub	33:308020
 @Michael Jackson: A História	2026
 1	1	dub	21:302107,23:385516,27:385516
@@ -2610,6 +2613,7 @@
 1	3	dub	19:332713/1/3,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3036384.mp4
 1	4	dub	19:332713/1/4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3036385.mp4
 1	7	dub	19:332713/1/7
+1	8	dub	19:332713/1/8
 @Minami Uma Advogada Extraordinária	2026
 1	1	dub	21:308511
 1	2	dub	21:308932

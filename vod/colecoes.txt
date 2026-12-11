@@ -13114,6 +13114,7 @@ s	A Casa Harper	paramountplus
 s	A Casa Mágica da Doozie	netflix,dreamworks
 s	A Casa Mágica da Gabby	netflix,dreamworks
 s	A Casa da Raven	disney
+s	A Casa de Bonecas da Gabby: Vamos Criar e Cozinhar no Natal	netflix,dreamworks
 s	A Casa do Dragão	hbo,livros
 s	A Casa do Mickey Mouse	disney
 s	A Casa do Mickey Mouse Mais	disney
@@ -13160,6 +13161,7 @@ s	A Disputa dos Confeiteiros: Natal	natal
 s	A Divisão	globoplay
 s	A Dona Do Pedaço	globoplay
 s	A Dona da Bola	netflix,warner,esportes
+s	A Elite: Rangers do Exército Americano	paramountplus
 s	A Emissária Divina	viagemtempo
 s	A Enciclopedia de Istambul	netflix
 s	A Enciclopédia de Istambul	netflix
@@ -13446,6 +13448,7 @@ s	A Vida em Outros Planetas	netflix
 s	A Vida no Nosso Planeta	netflix,dinossauros,sobrevivencia
 s	A Vida que Você Queria	netflix,lgbt
 s	A Vingança das Juanas	netflix
+s	A Vingança de Yunchu	livros
 s	A Vingança do Casamento Perfeito	livros,quadrinhos
 s	A Virada	esportes
 s	A Vizinha	livros
@@ -13515,6 +13518,7 @@ s	Adriano Imperador	paramountplus
 s	Adultos	fx
 s	Advogado Fantasma	tribunal
 s	Aeroporto: Área Restrita	warner,policiais
+s	Afinal, Quem é Hamish?	paramountplus,fatosreais
 s	Afinal, o que Querem as Mulheres?	globoplay
 s	Africa	bbc
 s	Afro Samurai	quadrinhos
@@ -13905,6 +13909,7 @@ s	As Piores Prisões do Mundo	prime
 s	As Poderosas Mustangues	esportes
 s	As Quatro Estações do Ano	netflix
 s	As Seguidoras	paramountplus
+s	As Tartarugas Mutantes Ninja	superherois,quadrinhos,viagemtempo,artesmarciais
 s	As Tartarugas Ninjas	nickelodeon,superherois,quadrinhos,alienigenas
 s	As Telefonistas	netflix
 s	As Terríveis Aventuras de Billy e Mandy	cartoon
@@ -14286,7 +14291,6 @@ s	Boondocks	cartoon,superherois,quadrinhos
 s	Boots	netflix,livros,escola,lgbt
 s	Borboletas Negras	serialkiller
 s	Boris	disneyplus
-s	Boruto- Naruto Next Generations	naruto,superherois,quadrinhos,artesmarciais
 s	Boruto: Naruto Next Generations	naruto,superherois,quadrinhos,artesmarciais
 s	Bosch	prime,policiais
 s	Bosch: O Legado	prime
@@ -14860,6 +14864,7 @@ s	D.B. Cooper: Desaparecimento no Ar	netflix,truecrime
 s	D.P Dog Day	netflix,superherois,quadrinhos,policiais
 s	D1ÁR10S	netflix
 s	DAN DA DAN	superherois,quadrinhos,alienigenas,escola
+s	DARK MACHINE THE ANIMATION	games
 s	DARK MOON: THE BLOOD ALTAR	quadrinhos,bruxaria
 s	DARLING in the FRANXX	distopia,escola
 s	DAVE	fx
@@ -15360,6 +15365,7 @@ s	Escola de Magia	superherois,livros,bruxaria
 s	Escola do Rock	nickelodeon
 s	Escola dos Romances Proibidos	netflix,escola,lgbt
 s	Esconda-se	tribunal
+s	Escrava Isaura	globoplay
 s	Escrito Nas Estrelas	globoplay
 s	Escrito nas Estrelas	globoplay
 s	Escândalo Bem Britânico	bbc
@@ -15402,6 +15408,7 @@ s	Estudos Sociais Crescendo na Era Digital	fx,escola
 s	Estética	warner,fx,medicos
 s	Eta Mundo Melhor	globoplay
 s	Eternal Yesterday	livros,escola,lgbt
+s	Eternally Yours	vampiros
 s	Etiqueta pelo Mundo	netflix
 s	Eu Danço	starz
 s	Eu Love Arlo	netflix
@@ -15701,6 +15708,7 @@ s	Gankutsuou	livros,escola
 s	Gantz	quadrinhos,alienigenas,sobrevivencia
 s	Garavito: O Monstro Serial	hbo
 s	García!	hbo,quadrinhos
+s	Garfield	nickelodeon,paramountplus,cachorros
 s	Garfield e Seus Amigos	superherois,quadrinhos,cachorros
 s	Gargantia on the Verdurous Planet	espaco,robos,distopia
 s	Garota Conhece o Mundo	disney,escola
@@ -17217,6 +17225,7 @@ s	Morador Indesejado	netflix,blumhouse,fatosreais,truecrime,policiais
 s	Morando na Estrada	globoplay
 s	Morangos com Açúcar	prime
 s	Morde & Assopra	globoplay
+s	Mordida de Amor	netflix
 s	More than a Married Couple, but Not Lovers	quadrinhos,escola
 s	Moria	netflix
 s	Moriarty the Patriot	quadrinhos,mafia,policiais
@@ -17340,6 +17349,7 @@ s	Médicos em Colapso	medicos
 s	NASCAR: Velocidade Máxima	netflix,prime
 s	NBA 5 em Quadra	netflix,esportes
 s	NCIS: Investigação Naval	policiais
+s	NCIS: New York	policiais
 s	NCIS: Origins	policiais
 s	NCIS: Sydney	paramountplus
 s	NEEDY GIRL OVERDOSE	games
@@ -17540,6 +17550,7 @@ s	O Aristocrata Decadente	netflix
 s	O Arsenal dos Espiões	netflix,espionagem,policiais
 s	O Assassinato Não Solucionado de Beverly Lynn Smith	prime
 s	O Assassinato de Jill Dando	netflix
+s	O Assassinato de JonBenét Ramsey	netflix,truecrime
 s	O Assassinato de Yara Gambirasio	netflix
 s	O Assassinato do Ator Rafael Miguel	hbo,warner
 s	O Assassinato do Galo do Ouro	hbo
@@ -17636,6 +17647,7 @@ s	O Escolhido	netflix
 s	O Escândalo de Chunhwa	princesas
 s	O Espantalho	serialkiller,policiais
 s	O Espetacular Homem-Aranha	marvel,disney,superherois,quadrinhos,escola
+s	O Espetáculo Vai Começar	netflix
 s	O Espião	netflix,fatosreais,livros,espionagem
 s	O Estrangulador de HillsideO Estrangulador de Hillside	truecrime
 s	O Estrangulador em Série	serialkiller,truecrime
@@ -18301,6 +18313,7 @@ s	People Magazine: Sobrevivendo a um Serial Killer	serialkiller,truecrime,polici
 s	Pepsi, Cadê Meu Avião	netflix
 s	Pequena Ellen	hbo,warner
 s	Pequenas Empresas & Grandes Negocios	globoplay
+s	Pequeno Kev	paramountplus
 s	Pequeno Problema	disneyplus
 s	Pequenos Desastres	paramountplus,livros
 s	Pequenos Incêndios por Toda Parte	hulu,livros
@@ -18643,6 +18656,7 @@ s	Rastro Perdido	amc
 s	Ratched	netflix
 s	Rattan	livros,demonios
 s	Raul Seixas: Eu Sou	globoplay,fatosreais
+s	Rauls	netflix
 s	Ravalear	hbo
 s	Rave Master	quadrinhos,bruxaria
 s	Raven of the Inner Palace	bruxaria
@@ -18659,6 +18673,7 @@ s	Reality Z	netflix,zumbis
 s	Rearrange	quadrinhos,viagemtempo,escola
 s	Reação Nuclear	netflix
 s	Rebelde	escola
+s	Rebelião	netflix,anos80
 s	Reboot	robos
 s	Reborn	superherois,quadrinhos,mafia,viagemtempo
 s	Reborn as a Cat	quadrinhos,cachorros
@@ -18696,6 +18711,7 @@ s	Release the Spyce	espionagem
 s	Relembre	netflix
 s	Remedy	medicos
 s	Ren Yu	livros
+s	Renascendo Como Novato	esportes
 s	Renascendo Rico	livros
 s	Renascer	globoplay
 s	Renascido para o Asfalto	netflix
@@ -19926,6 +19942,7 @@ s	Trigun	quadrinhos,distopia
 s	Trillion Game	quadrinhos
 s	Trinity	netflix
 s	Trinity Blood	livros,vampiros,distopia
+s	Trinity Seven	quadrinhos,bruxaria
 s	Trinta e Nove	medicos
 s	Troca Suspeita	netflix,livros
 s	Troca de Esposas	warner
@@ -20229,6 +20246,8 @@ s	Vinte e Um	escola
 s	Vinyl	hbo
 s	Violetta	disney,musicais
 s	Violetta Momentos Favoritos	disneyplus
+s	Violência Excessiva: O Que Aconteceu com Todd Stermer?	hulu,truecrime
+s	Vira Lata	globoplay
 s	Viral Hit	quadrinhos,artesmarciais
 s	Virando o Jogo dos Campeões	disneyplus,esportes
 s	Virei Vampira	vampiros

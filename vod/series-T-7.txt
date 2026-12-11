@@ -470,6 +470,11 @@
 4	10	dub	19:4429/4/13,33:74903,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913478.mp4
 4	11	dub	19:4429/4/14,33:74904,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2913479.mp4
 4	12	dub	19:4429/4/15
+@Timberlake
+1	1	dub	19:343253/1/1
+1	1	leg	19:343253/1/1.mp4?lang=leg
+1	2	dub	19:343253/1/2
+1	2	leg	19:343253/1/2.mp4?lang=leg
 @Time
 1	1	dub	23:254567,23:225400,27:254567,27:225400,33:129389,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2970226.mp4
 1	2	dub	23:254568,23:225401,27:254568,27:225401,33:129390,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2970227.mp4
@@ -3389,16 +3394,3 @@
 1	12	leg	19:34664/1/12.mp4?lang=leg,https://animesfhd.net/api/v/s6?source=650424525442849&playlist=.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3020674.mp4
 1	13	dub	23:256776,27:256776
 1	13	leg	19:34664/1/13.mp4?lang=leg,https://animesfhd.net/api/v/s6?source=963014115360562&playlist=.m3u8,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3020675.mp4
-@Tonari no Kyuuketsuki-san
-1	1	leg	https://nsrv.classotaku.app/file/classgg/4058/1.mp4
-1	2	leg	https://nsrv.classotaku.app/file/classgg/4058/2.mp4
-1	3	leg	https://nsrv.classotaku.app/file/classgg/4058/3.mp4
-1	4	leg	https://nsrv.classotaku.app/file/classgg/4058/4.mp4
-1	5	leg	https://nsrv.classotaku.app/file/classgg/4058/5.mp4
-1	6	leg	https://nsrv.classotaku.app/file/classgg/4058/6.mp4
-1	7	leg	https://nsrv.classotaku.app/file/classgg/4058/7.mp4
-1	8	leg	https://nsrv.classotaku.app/file/classgg/4058/8.mp4
-1	9	leg	https://nsrv.classotaku.app/file/classgg/4058/9.mp4
-1	10	leg	https://nsrv.classotaku.app/file/classgg/4058/10.mp4
-1	11	leg	https://nsrv.classotaku.app/file/classgg/4058/11.mp4
-1	12	leg	https://nsrv.classotaku.app/file/classgg/4058/12.mp4

@@ -247,7 +247,6 @@ Hello Kitty e Amigos: Vamos Brincar (2019)	dub=18:835188,22:230147,26:230147,32:
 Hello Ladies O Filme	dub=18:303623,22:400048,22:382990,26:400048,26:382990,32:306310,32:301109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799376.mp4	leg=32:301109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796910.mp4
 Hello, Love, Again	dub=18:1292359,22:311097,26:311097
 Hello World	dub=18:604605	leg=18:604605.mp4?lang=leg
-Helloween: Rock In Rio 2019 (2019)	dub=20:40679
 Hellraiser 3 - Inferno na Terra (1992)	dub=18:11569
 Hellraiser 9 - Revelacoes (2011)	dub=18:70584
 Hellraiser II: Renascido das Trevas (1988)	dub=18:9064,20:152999,22:349045,22:349044,26:349045,26:349044,32:49107,32:49109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783771.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783797.mp4	leg=32:74274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789115.mp4
@@ -512,7 +511,7 @@ Homem-Aranha: Um Novo Dia 4K	dub=22:400024,22:399916,26:400024,26:399916
 Homem com H (2025)	dub=18:1212121,20:263962,22:329330,22:329329,26:329330,26:329329,32:38323,32:74560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781193.mp4	leg=32:74560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789192.mp4
 Homem de Deus (2022)	dub=18:952464,20:121128,22:158016,22:158014,26:158016,26:158014,32:26729,32:74565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778499.mp4	leg=32:74565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789216.mp4
 Homem de Fé (2021)	dub=18:733209,20:153344,22:202580,22:202579,26:202580,26:202579,32:26720,32:74554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778443.mp4	leg=20:155608,20:156037,32:74554,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789240.mp4
-Homem de Ferro 2 (2010)	dub=18:10138,20:63917,22:391858,22:391857,26:391858,26:391857,32:4072,32:311872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803592.mp4	leg=18:10138.mp4?lang=leg,32:311872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800685.mp4
+Homem de Ferro 2 (2010)	dub=18:10138,20:63917,22:391858,22:391857,26:391858,26:391857,32:4072,32:311872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803592.mp4	leg=18:10138.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800685.mp4
 Homem de Ferro (2008)	dub=18:1726,20:63916,22:391856,22:391855,26:391856,26:391855,32:4068,32:311874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803559.mp4	leg=18:1726.mp4?lang=leg,32:311874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800740.mp4
 Homem de Ferro 3 (2013)	dub=18:68721,20:239463,20:239634,22:391860,22:391859,26:391860,26:391859,32:4076,32:311873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803625.mp4	leg=18:68721.mp4?lang=leg,32:311873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800714.mp4
 Homem de Ferro A Batalha Contra Ezekiel Stane	dub=22:379110,22:379109,26:379110,26:379109,32:256199,32:256214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796658.mp4	leg=32:256214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796596.mp4

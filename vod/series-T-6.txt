@@ -1554,6 +1554,8 @@
 1	8	leg	19:321518/1/8.mp4?lang=leg
 1	9	dub	19:321518/1/9,23:407354,27:407354
 1	9	leg	19:321518/1/9.mp4?lang=leg
+1	10	dub	19:321518/1/10
+1	10	leg	19:321518/1/10.mp4?lang=leg
 @The Wrong Way to Use Healing Magic
 1	1	dub	19:131365/1/1,23:251825,23:239968,27:251825,27:239968,33:42066,https://nsrv.classotaku.app/file/classgg/1334/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2888189.mp4
 1	1	leg	https://nsrv.classotaku.app/file/classgg/1333/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3020538.mp4

@@ -113,7 +113,7 @@ Pais E Filhos Legiao Urbana	dub=20:102126
 Pais Muito Loucos	dub=22:33399,26:33399,32:18516,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776411.mp4
 Pais Muito Loucos (2019)	dub=20:40771
 Paisagem com Mão Invisível (2023)	dub=18:777411,20:186700,22:230158,22:230135,26:230158,26:230135,32:36332,32:85659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780671.mp4	leg=32:85659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791693.mp4
-Paisagem Concreta	dub=22:408350,26:408350
+Paisagem Concreta	dub=18:1038956,22:408350,26:408350
 Paisagem de Natal	dub=18:550385
 Paixão à Flor da Pele	dub=18:11208
 PAIXAO ARDENTE (2022)	dub=18:1006973,32:301760	leg=32:301760,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797668.mp4
@@ -737,6 +737,7 @@ Perigos da Rede	dub=18:159389,22:162995,26:162995,32:30610,http://encontreaquix.
 Perigosa Ambição	dub=18:80957
 Perigosas (2009)	dub=20:287059
 Perlimps (2023)	dub=18:829424,20:230807,22:255012,26:255012,32:10784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774684.mp4
+Permafrost	dub=18:1625106
 Permanência (2014)	dub=18:299071,20:283710,22:129541,26:129541,32:39098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781599.mp4
 Permanente	dub=18:450438,22:405819,22:405818,26:405819,26:405818,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085043.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084985.mp4
 Permissão (2018)	dub=18:390059,22:22557,26:22557,32:18706,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776642.mp4
@@ -938,7 +939,7 @@ Pisque Duas Vezes 4K	dub=22:291275,26:291275,32:58106
 Pistoleiros do Entardecer	dub=22:347161,22:347160,26:347161,26:347160,32:35221,32:86436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780532.mp4	leg=32:86436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792109.mp4
 Pistoleiros: Mãos que Matam (2023)	dub=18:1145358,20:268916,22:339404,22:339403,26:339404,26:339403,32:35218,32:86430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780497.mp4	leg=32:86430,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792079.mp4
 Pistoleiros: Vingança Sem Perdão (2017)	dub=18:492429,20:218848
-Pistolino e o Filme que não Acaba Nunca	dub=22:408353,26:408353
+Pistolino e o Filme que não Acaba Nunca	dub=18:1049206,22:408353,26:408353
 Pitada do Amor (2017)	dub=18:437515
 Pitanga	dub=22:379124,26:379124,32:256234,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796321.mp4
 Pitbull - Força Bruta (2021)	dub=18:857700,20:127068,22:166230,22:166200,26:166230,26:166200,32:6593,32:86438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804453.mp4	leg=32:86438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792143.mp4
@@ -1609,7 +1610,7 @@ Próxima Parada: Lar Doce Lar (2021)	dub=18:770254,20:73789,22:142958,22:142957,
 Proxima Parada: Natal (2021)	dub=18:877004,22:186786,22:186785,26:186786,26:186785,32:34635,32:87103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780310.mp4	leg=32:87103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792122.mp4
 Proximity	dub=22:62471,26:62471,32:87067	leg=32:87067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791895.mp4
 PS Ainda te amo (2007)	dub=32:303119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798917.mp4
-Psico SA	dub=22:409048,26:409048
+Psico SA	dub=18:1305209,22:409048,26:409048
 Psiconautas, os Filhos Esquecidos (2015)	dub=18:361705	leg=18:361705.mp4?lang=leg
 Psicopata Americano 2 (2002)	dub=18:10726,20:145752,22:192670,26:192670,32:51505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784262.mp4
 Psicopata Americano (2000)	dub=18:1359,20:145751,22:192669,26:192669,32:51500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784232.mp4

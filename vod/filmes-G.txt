@@ -235,7 +235,7 @@ George Washington 4K	dub=22:393191,26:393191,32:312531
 George Washington - O Primeiro Presidente da América	dub=22:291897,22:291896,26:291897,26:291896,32:26414,32:73511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778553.mp4	leg=32:73511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788948.mp4
 George Washington - O Primeiro Presidente da América (2022)	dub=20:249433
 Geração Alpha	dub=18:1097791,22:408055,26:408055
-Geração do Futuro (2023)	dub=18:889675,20:239430,22:317458,22:317457,26:317458,26:317457,32:35884,32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780701.mp4	leg=32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788991.mp4
+Geração do Futuro (2023)	dub=18:889675,22:317458,22:317457,26:317458,26:317457,32:35884,32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780701.mp4	leg=32:73517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788991.mp4
 Gerda	dub=32:26419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778573.mp4	leg=32:73501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788899.mp4
 Gerda [656097]	dub=18:656097,22:317272,22:317271,26:317272,26:317271,32:26419,32:73501
 Gerônimo Uma Lenda Americana	dub=22:377227,22:377226,26:377227,26:377226,32:254255,32:254263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795595.mp4	leg=32:254263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795833.mp4
@@ -459,7 +459,7 @@ Grace Kelly: Uma Princesa American	dub=22:360849,26:360849
 Gracinha	dub=18:893656,22:312298,26:312298,32:26497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778275.mp4
 Grafted	dub=22:307930,26:307930,32:73799	leg=18:1201262.mp4?lang=leg,32:73799,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789111.mp4
 Gran Torino	dub=18:13223,22:322005,22:175805,26:322005,26:175805,32:26492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778785.mp4
-Gran Turismo: De Jogador a Corredor (2023)	dub=18:980489,20:239311,20:159618,22:217202,22:217201,26:217202,26:217201,32:56085,32:3932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785091.mp4	leg=32:73789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789043.mp4
+Gran Turismo: De Jogador a Corredor (2023)	dub=18:980489,20:159618,22:217202,22:217201,26:217202,26:217201,32:56085,32:3932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785091.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803748.mp4	leg=32:73789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789043.mp4
 Gran Turismo De Jogador a Corredor 4K	dub=22:217275,26:217275,32:56085
 Grand Canyon ao Extremo (2019)	dub=18:584765,20:42334,22:310600,22:92558,26:310600,26:92558
 Grand Finale	dub=32:15410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775668.mp4	leg=32:73784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789010.mp4

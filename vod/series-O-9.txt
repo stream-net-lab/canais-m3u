@@ -1,3 +1,21 @@
+@Onegai Twins
+1	1	leg	https://nsrv.classotaku.app/file/classgg/3544/1.mp4
+1	2	leg	https://nsrv.classotaku.app/file/classgg/3544/2.mp4
+1	3	leg	https://nsrv.classotaku.app/file/classgg/3544/3.mp4
+1	4	leg	https://nsrv.classotaku.app/file/classgg/3544/4.mp4
+1	5	leg	https://nsrv.classotaku.app/file/classgg/3544/5.mp4
+1	6	leg	https://nsrv.classotaku.app/file/classgg/3544/6.mp4
+1	7	leg	https://nsrv.classotaku.app/file/classgg/3544/7.mp4
+1	8	leg	https://nsrv.classotaku.app/file/classgg/3544/8.mp4
+1	9	leg	https://nsrv.classotaku.app/file/classgg/3544/9.mp4
+1	10	leg	https://nsrv.classotaku.app/file/classgg/3544/10.mp4
+1	11	leg	https://nsrv.classotaku.app/file/classgg/3544/11.mp4
+1	12	leg	https://nsrv.classotaku.app/file/classgg/3544/12.mp4
+@ONI: A Lenda do Deus do Trovão
+1	1	dub	23:178187,27:178187,33:150891,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855253.mp4
+1	2	dub	23:178188,27:178188,33:150892,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855254.mp4
+1	3	dub	23:178189,27:178189,33:150893,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855255.mp4
+1	4	dub	23:178190,27:178190,33:150894,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855256.mp4
 @ONI: A Lenda do Deus do Trovão	2022
 1	1	dub	33:150891
 1	2	dub	33:150892
@@ -174,7 +192,9 @@
 5	7	dub	19:107113/5/7,23:347849,27:347849,33:238014,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2956238.mp4
 5	8	dub	19:107113/5/8,23:348889,27:348889,33:238015,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2956239.mp4
 5	9	dub	19:107113/5/9,23:350241,27:350241,33:238016,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2956240.mp4
-5	10	dub	23:350413,27:350413,33:238017,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2956241.mp4
+5	10	dub	19:107113/5/10,23:350413,27:350413,33:238017,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2956241.mp4
+6	1	dub	19:107113/6/1
+6	2	dub	19:107113/6/2
 @Only Murders in the Building	2021
 1	1	dub	21:121445
 1	2	dub	21:121446
@@ -1497,14 +1517,14 @@
 1	12	dub	19:122198/1/12,23:176962,27:176962,33:31618,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918444.mp4
 1	13	dub	19:122198/1/13,23:176963,27:176963,33:31619,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2918445.mp4
 @Ordinary Joe	2021
-1	1	dub	21:247008,21:247011
-1	2	dub	21:246996,21:247013
-1	3	dub	21:247005,21:247014
-1	4	dub	21:247016,21:247000
+1	1	dub	21:247011,21:247008
+1	2	dub	21:247013,21:246996
+1	3	dub	21:247014,21:247005
+1	4	dub	21:247000,21:247016
 1	5	dub	21:247012,21:247004
-1	6	dub	21:246998,21:247023
+1	6	dub	21:247023,21:246998
 1	7	dub	21:247021,21:247024
-1	8	dub	21:247007,21:247022
+1	8	dub	21:247022,21:247007
 1	9	dub	21:247020,21:247001
 1	10	dub	21:247018,21:247019
 1	11	dub	21:247009,21:247025
@@ -3097,17 +3117,3 @@
 2	11	dub	19:84154/2/11,21:124145,23:27964,27:27964,33:151180,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855579.mp4
 2	12	dub	19:84154/2/12,21:124146,23:27965,27:27965,33:151181,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855580.mp4
 2	13	dub	19:84154/2/13,21:124147,23:27966,27:27966,33:151182,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2855581.mp4
-@Os 39
-1	1	dub	23:347988,27:347988,33:17182,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986583.mp4
-1	2	dub	23:347989,27:347989,33:17183,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986584.mp4
-1	3	dub	23:347990,27:347990,33:17185,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986585.mp4
-1	4	dub	23:347991,27:347991,33:17186,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986586.mp4
-1	5	dub	23:347992,27:347992,33:17187,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986587.mp4
-1	6	dub	23:347993,27:347993,33:17189,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2986588.mp4
-@Os 39	2024
-1	1	dub	21:274649
-1	2	dub	21:274650
-1	3	dub	21:274651
-1	4	dub	21:274652
-1	5	dub	21:274653
-1	6	dub	21:274654

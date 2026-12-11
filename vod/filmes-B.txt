@@ -195,7 +195,7 @@ Barba Ensopada de Sangue (2026)	dub=18:1078801,20:302947,22:387497,22:387496,26:
 Barba Ensopada de Sangue 4K	dub=22:387534,26:387534,32:309170
 Barbarella	dub=18:8069
 Barbeiragem Total (2004)	dub=20:284351
-Barbie (2023)	dub=18:346698,20:239309,20:159314,22:252904,22:214606,26:252904,26:214606,32:54832,32:13448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785180.mp4	leg=32:65772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787230.mp4
+Barbie (2023)	dub=18:346698,20:159314,22:252904,22:214606,26:252904,26:214606,32:54832,32:13448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785180.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775086.mp4	leg=32:65772,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787230.mp4
 Barbie 4K	dub=22:214605,26:214605,32:54832
 Barbie: A Princesa & A Popstar (2012)	dub=18:129533,20:258547
 Barbie a Princesa e a Pop Star	dub=22:20329,26:20329,32:8845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774303.mp4
@@ -259,7 +259,7 @@ Bark (2024)	dub=18:1146892
 Barra Nova	dub=18:1170081,22:375088,26:375088,32:253623,32:254708,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795226.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796266.mp4
 Barra Pesada	dub=22:384659,22:384658,26:384659,26:384658,32:307374,32:307390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799483.mp4	leg=32:307390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799517.mp4
 Barrabás	dub=22:344548,22:48170,26:344548,26:48170,32:24157,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777923.mp4
-Barrabás (1961)	dub=18:202643,20:6047,20:91322
+Barrabás (1961)	dub=18:202643,20:91322
 Barrabás (2019)	dub=18:24248,20:282836
 Barraco de Família (2023)	dub=18:1000146,20:153062,22:199877,26:199877,32:37787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781295.mp4
 Barravento	dub=22:382364,26:382364,32:301294,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797231.mp4
@@ -602,7 +602,7 @@ Bert Kreischer Sortudo	dub=18:1439890,22:316232,26:316232,32:66117	leg=32:66117,
 Besouro	dub=22:286471,26:286471,32:2434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803200.mp4
 Besouro (2009)	dub=18:565770,20:285626
 Besouro Azul	dub=22:216150,22:216149,26:216150,26:216149,32:54908,32:35579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784733.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802665.mp4	leg=32:66119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787277.mp4
-Besouro Azul (2023)	dub=20:239310,20:159592	leg=20:159432
+Besouro Azul (2023)	dub=20:159592	leg=20:159432
 Besouro Azul 4K	dub=22:401857,22:216196,26:401857,26:216196,32:54908
 Bessie	dub=18:330544,22:144077,26:144077,32:24246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778086.mp4
 Best Cop Ever (2024)	dub=18:1357780,22:288565,26:288565,32:66123	leg=32:66123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787304.mp4
@@ -850,7 +850,7 @@ Bloodline (2019)	dub=18:543917	leg=20:154491
 Bloodline Legendado	leg=22:30543,26:30543,32:66364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787760.mp4
 BloodRayne	dub=18:168705
 Bloodshot	dub=22:362601,22:362600,26:362601,26:362600,32:54941,32:54944,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784959.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784989.mp4	leg=32:66384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787399.mp4
-Bloodshot (2020)	dub=20:41759,20:239302,32:300806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804957.mp4	leg=20:154492
+Bloodshot (2020)	dub=20:41759,20:904,32:300806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804957.mp4	leg=20:154492
 Bloodshot 4K	dub=22:42537,22:42014,26:42537,26:42014,32:54941,32:54944
 Bloody Escape	dub=22:318092,26:318092,32:66379	leg=32:66379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787370.mp4
 Bloody Hell (2023)	leg=20:154496

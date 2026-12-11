@@ -227,6 +227,7 @@ Pequenas Histórias com Bluey	2024	2	33
 Pequenas Maravilhas		2	12
 Pequenas Mentiras - Tatli Kucuk Yalancilar		2	13
 Pequeno Gigante		2	13
+Pequeno Kev		2	20
 Pequeno Nicolás: A Surreal História de um Cara-de-pau	2024	2	3
 Pequeno Príncipe e Seus Amigos		2	39
 Pequeno Problema		2	26
@@ -239,7 +240,7 @@ Pequenos Grandes Lutadores		2	6
 Pequenos Incêndios por Toda Parte		2	8
 Pequenos Profetas	2026	2	6
 Perception: Truques da Mente		2	39
-Percy Jackson e os Olimpianos	2023	2	22
+Percy Jackson e os Olimpianos	2023	2	24
 Perdendo o Juizo		2	10
 Perdendo o Juizo	2025	2	10
 Perdida		2	11
@@ -297,7 +298,7 @@ Pesca Mortal: O Retorno do Viking		2	11
 Pesca Mortal: O Retorno do Viking	2022	2	10
 Pessoa de Interesse		2	103
 Pestinha e Feroz		2	13
-Pet Channel		2	52
+Pet Channel		3	52
 Pet Stars		3	5
 Petals of Reincarnation		3	13
 Pete, o Gato	2017	3	41
@@ -397,7 +398,7 @@ Pluft, o Fantasminha		3	3
 Plumas e Paetes		3	185
 Plumas & Paetês		3	184
 Plunderer		3	10
-Pluribus	2025	3	9
+Pluribus	2025	4	9
 Plus Sized Elf		4	14
 Plus sized Misadventures in Love		4	12
 PLUTO		4	12
@@ -497,7 +498,7 @@ Possibly the Greatest Alchemist of All Time	2025	4	2
 Posso Ajudar?		4	16
 Posso Ajudar?	2022	4	16
 Posso Explicar		4	12
-Posso te Contar um Segredo	2024	4	2
+Posso te Contar um Segredo	2024	5	2
 Post Mortem		5	6
 Post Mortem: Ninguém Morre em Skarnes		5	6
 Pouca Fé	2023	5	6
@@ -537,7 +538,7 @@ Prêmio Multishow de Humor: O Reality	2025	5	20
 Presas na Bolivia (2025)		5	6
 Presença de Anita		5	16
 Presença de Anita	2001	5	13
-Presente		5	3
+Presente		5	4
 Presente de Amor		5	100
 Presente de Amor - Regalo de Amor		5	100
 Presidente Curtis	2026	5	10
@@ -566,7 +567,7 @@ Primeiros Amores		5	6
 Primeiros Anos		5	6
 Primo		5	8
 Prince of Stride: Alternative		5	12
-Princesa e Estrategista	2026	5	35
+Princesa e Estrategista		5	40
 Princesas da Prisao		5	10
 Princesinha Sofia		5	109
 Princess Connect! Re Dive		5	9
@@ -597,7 +598,7 @@ Private Tutor to the Dukes Daughter		5	13
 Privilegios		5	6
 Privilégios	2026	5	6
 Pro Bono		5	12
-Pro Bono	2025	5	12
+Pro Bono	2025	6	12
 Problem Children are Coming from Another World,aren't they?		6	10
 Procura-se: O Maior Fugitivo das Américas		6	3
 Procura-se: O Maior Fugitivo das Américas	2022	6	3

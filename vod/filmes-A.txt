@@ -257,7 +257,7 @@ A Caixa Azul (2026)	dub=18:1620996,20:295218
 A Caixa de Pandora	dub=18:905,22:95933,26:95933,32:12299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775303.mp4
 A Caixa de Pandora (1999)	dub=18:82401
 A Caixa de Pandora (2020)	dub=18:626020,20:42172
-A Caixa do Demônio	dub=22:401065,26:401065	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802466.mp4
+A Caixa do Demônio	dub=18:1500890,22:401065,26:401065	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802466.mp4
 A Caixa dos Prazeres	dub=18:728144
 A Caixa Preta	dub=18:505552
 A Câmara do Medo (2018)	dub=18:514547,20:65003,22:67477,26:67477,32:22390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777550.mp4
@@ -287,6 +287,7 @@ A Cara do Pai (1981)	dub=18:53922,20:285226,22:133088,26:133088,32:12311,http://
 A Cara que Mereces	dub=22:400839,26:400839	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802528.mp4
 A Carga	dub=22:252496,22:252495,26:252496,26:252495,32:22283,32:60254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777884.mp4	leg=32:60254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786132.mp4
 A Carga (2018)	dub=20:2243
+A Carne é Fraca	dub=18:1177445
 A Carrocinha	dub=18:75210
 A Carta (2012)	dub=18:122928
 A Carta de Natal (2024)	dub=18:1325888,20:279221,22:353758,22:353757,26:353758,26:353757,32:130,32:60269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795905.mp4	leg=32:60269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786211.mp4
@@ -300,7 +301,7 @@ A Casa (2021)	dub=20:220084,32:300973	leg=http://encontreaquix.org:80/movie/3llo
 A Casa (2021) (2022)	leg=20:153785
 A Casa Amaldiçoada (1999)	dub=18:11618,20:152653,22:372729,22:372728,26:372729,26:372728,32:251253,32:251212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795407.mp4	leg=32:251212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795039.mp4
 A Casa ao Lado	leg=18:480308.mp4?lang=leg
-A Casa Assombrada (2019)	dub=18:491132,20:40570
+A Casa Assombrada (2019)	dub=18:491132
 A Casa Caiu (2003)	dub=18:10678,20:284265,22:197447,26:197447,32:12295,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775267.mp4
 A Casa Caiu: Um Cassino na Vizinhança (2017)	dub=18:345914,20:284260,22:332681,22:332680,26:332681,26:332680,32:12304,32:60284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774881.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775341.mp4	leg=32:60284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786261.mp4
 A Casa da Armadilha	dub=22:359263,22:359262,26:359263,26:359262,32:124,32:60280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804833.mp4	leg=32:60280,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786285.mp4
@@ -396,7 +397,7 @@ A CEO SECRETA	dub=32:302228,32:302661,http://encontreaquix.org:80/movie/3llohwk4
 A Cereja do Natal	dub=22:405264,26:405264	leg=18:1463182.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807098.mp4
 A Chamada	dub=32:53947,32:1536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784937.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802941.mp4	leg=32:60370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786198.mp4
 A Chamada [830790]	dub=22:278103,22:219943,26:278103,26:219943,32:1536,32:60370	leg=18:830790.mp4?lang=leg
-A Chamada (2023)	dub=18:762430,20:239354,20:159760,32:300796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805054.mp4
+A Chamada (2023)	dub=18:762430,20:159760,32:300796,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805054.mp4
 A Chance	dub=22:98807,26:98807,32:41122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781991.mp4
 A Chance (2019)	dub=20:71545
 A CHANCE DA REDENCAO	dub=32:301497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797333.mp4
@@ -612,7 +613,7 @@ A Deusa dos Vagalumes (2020) (2020)	leg=20:153807
 A Deusa Fortuna	dub=22:133032,22:133024,26:133032,26:133024,32:22406,32:60572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777274.mp4	leg=32:60572,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786374.mp4
 A Deusa Fortuna (2019) (2019)	leg=20:153808
 A Difícil Vingança (2012)	dub=18:109500,20:153349
-A Discussão (2020)	dub=18:735436,20:42175,22:108687,26:108687,32:12350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775381.mp4
+A Discussão (2020)	dub=18:735436,22:108687,26:108687,32:12350,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775381.mp4
 A Discussão (2020) (2020)	leg=20:153809
 A Disputa (2021)	dub=18:840283,22:344517,22:344516,26:344517,26:344516,32:36786,32:60557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781160.mp4	leg=32:60557,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786297.mp4
 A Disputa do Natal	dub=22:140798,26:140798,32:60585	leg=18:888652.mp4?lang=leg,32:60585,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786053.mp4
@@ -966,14 +967,14 @@ A Fotografia (2020)	dub=18:589049,20:42021
 A Fraternidade (2016)	dub=18:403569,20:284270,22:396188,22:396187,26:396188,26:396187,32:12445,32:315676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775298.mp4	leg=32:315676,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801737.mp4
 A Fraude	dub=18:715297
 A Fraude - Uma História Real	dub=18:21039
-A Freira 2 (2023)	dub=18:968051,20:239320,20:159656,22:265785,22:265784,26:265785,26:265784,32:54053,32:46832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784663.mp4	leg=32:60884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786390.mp4
+A Freira 2 (2023)	dub=18:968051,20:159656,22:265785,22:265784,26:265785,26:265784,32:54053,32:46832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784663.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783096.mp4	leg=32:60884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786390.mp4
 A Freira (2018)	dub=18:439079,20:41718,20:748,22:265783,22:265782,26:265783,26:265782,32:54063,32:46827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784759.mp4	leg=32:60875,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786328.mp4
 A Friend of the Family True Evil	dub=18:1044864,22:404761,22:404760,26:404761,26:404760	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806759.mp4
 A Fronteira (2012)	dub=18:146955
 A Fuga	dub=22:358793,22:358792,26:358793,26:358792,32:1590,32:60889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803059.mp4	leg=32:60889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786419.mp4
 A Fuga (2012)	dub=18:97614
 A Fuga das Galinhas (2000)	dub=18:7443,20:217046,22:26434,26:26434,32:8408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774421.mp4
-A Fuga das Galinhas: A Ameaça dos Nuggets (2023)	dub=18:520758,20:239328,20:216334,22:233487,22:233472,26:233487,26:233472,32:54068,32:8404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784790.mp4	leg=32:60880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786354.mp4
+A Fuga das Galinhas: A Ameaça dos Nuggets (2023)	dub=18:520758,20:216334,22:233487,22:233472,26:233487,26:233472,32:54068,32:8404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784790.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774391.mp4	leg=32:60880,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786354.mp4
 A Fuga de Akilla (2021)	dub=18:736593,22:164220,22:164219,26:164220,26:164219,32:21049,32:60895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777252.mp4	leg=32:60895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786479.mp4
 A Fuga de Akilla (2021) (2021)	leg=20:153836
 A Fuga de Alice (2021)	dub=18:552317,20:215487,22:233488,22:233473,26:233488,26:233473,32:43524,32:60893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782409.mp4	leg=32:60893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786448.mp4
@@ -992,7 +993,7 @@ A Fúria de Drácula (2023)	dub=18:1144028,20:239458,20:218809,22:241566,22:2415
 A Fúria de Simuroc	dub=18:71628
 A Fúria de Vajra	dub=18:254672
 A Furia do Dragao	dub=22:98639,26:98639,32:1594,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803258.mp4
-A Fúria do Dragão (1972)	dub=18:11713,20:63902
+A Fúria do Dragão (1972)	dub=18:11713
 A Fúria do Justiceiro	dub=18:21338
 A Fúria do Monstro (2022)	dub=18:709716
 A Fúria do Protetor (1985)	dub=18:45408,22:97161,26:97161,32:1598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803291.mp4
@@ -1609,7 +1610,7 @@ A Maldição da Primeira Colheita (2024)	dub=18:1132497,20:279630,22:354129,22:3
 A Maldição da Prisão	dub=18:1134866,22:407438,22:407437,26:407438,26:407437
 A Maldição da Sereia (2019)	dub=18:504631,20:152703,22:67481,26:67481,32:47047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783156.mp4
 A Maldição da Torre	dub=22:249697,22:249696,26:249697,26:249696,32:47057,32:61500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783214.mp4	leg=32:61500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786318.mp4
-A Maldição da Torre (2022)	dub=18:854881,20:239543
+A Maldição da Torre (2022)	dub=18:854881
 A Maldição da Torre (2024)	dub=20:220866
 A Maldição das Aranhas	dub=18:30315
 A Maldição das Bruxas	dub=18:33990
@@ -1744,7 +1745,6 @@ A Menina e o Dragão (2024)	dub=18:588648,20:249788,22:297274,22:297273,26:29727
 A Menina e o Leão (2018)	dub=18:498248,20:64822,22:27536,26:27536,32:33481,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780130.mp4
 A Menina e o Porquinho	dub=18:9986,22:175802,26:175802,32:33486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780160.mp4
 A Menina Invisível	dub=18:581599,22:198184,22:198183,26:198184,26:198183,32:11900,32:61692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774584.mp4	leg=32:61692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786334.mp4
-A Menina Invisível (2019) (2019)	leg=20:153888
 A Menina que Acredita em Milagres (2021)	dub=18:805195,20:91098,22:171353,22:171339,26:171353,26:171339,32:22779,32:61683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777599.mp4	leg=32:61683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786759.mp4
 A Menina que Acredita em Milagres (2021) (2021)	leg=20:153887
 A Menina Que Matou os Pais (2021)	dub=18:608804,20:65562,22:129589,26:129589,32:22789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777659.mp4
@@ -1770,6 +1770,7 @@ A Minha Canção de Amor	dub=22:359730,22:359729,26:359730,26:359729,32:52857,32
 A Minha Casa Caiu	dub=22:382640,22:382639,26:382640,26:382639,32:306299,32:300988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799501.mp4	leg=32:300988,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796888.mp4
 A Minha Casa Caiu (2014)	dub=20:2497
 A Minha Ex Mulher Mais Rica do Mundo	dub=32:303502	leg=32:303502,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799684.mp4
+A Minha História Já Fala Por Mim	dub=18:1702483
 A Minha Mae e a Herdeira	dub=32:303336	leg=32:303336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799194.mp4
 A MINHA MAE E UMA HERDEIRA	dub=22:389476,26:389476,32:302664	leg=32:302664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798340.mp4
 A Missão	dub=22:336965,22:336964,26:336965,26:336964,32:1669,32:61705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803316.mp4	leg=32:61705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786446.mp4
@@ -1880,6 +1881,7 @@ A Névoa (2005)	dub=18:791,20:152721
 A Névoa da Guerra (2025)	dub=18:1138621,20:279629,20:281098,22:354137,22:354136,26:354137,26:354136,32:218,32:61912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796154.mp4	leg=32:61912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786672.mp4
 A Nice Girl Like You	dub=22:64371,26:64371,32:61846	leg=32:61846,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786703.mp4
 A Night in (2005)	dub=22:299797,26:299797,32:61834	leg=32:61834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786630.mp4
+A Noa - A Nova Onda Apocalipse	dub=18:1395643
 A Noite Amarela	dub=18:575869
 A Noite Antes do Natal (2022)	dub=18:1028547,20:153587,22:203896,22:203895,26:203896,26:203895,32:39695,32:61851,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781672.mp4	leg=32:61851,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786735.mp4
 A NOITE CAIU	dub=32:309770	leg=32:309770,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799918.mp4
@@ -1904,7 +1906,7 @@ A Noite do Jogo (2018)	dub=18:445571,20:2498,22:324814,22:324813,26:324814,26:32
 A Noite dos Demônios	dub=22:385777,22:385776,26:385777,26:385776,32:308147,32:308109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800116.mp4	leg=32:308109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799889.mp4
 A Noite dos Demônios 2	dub=18:24925
 A Noite dos Generais	dub=18:42700
-A Noite dos Lobisomens (2024)	dub=18:970450,20:260549,22:320556,22:320555,26:320556,26:320555,32:47263,32:61861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783284.mp4	leg=20:261279,20:261438,32:61861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786791.mp4
+A Noite dos Lobisomens (2024)	dub=18:970450,20:260549,22:320556,22:320555,26:320556,26:320555,32:47263,32:61861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783284.mp4	leg=20:261279,32:61861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786791.mp4
 A Noite dos Mortos Vivos (1990)	dub=18:19185,22:128514,22:97164,26:128514,26:97164,32:251507,32:47272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795390.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783337.mp4
 A Noite dos Mortos Vivos: Re-Animação	dub=18:95667
 A Noite é Delas (2017)	dub=18:397422,20:284299,22:47402,26:47402,32:12675,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775172.mp4
@@ -2071,7 +2073,7 @@ A Pequena Sereia	dub=22:212960,22:204489,26:212960,26:204489,32:54266,32:8487,ht
 A Pequena Sereia (1989)	dub=18:10144	leg=18:10144.mp4?lang=leg
 A Pequena Sereia 2 - O Retorno Para o Mar (2000)	dub=18:10898
 A Pequena Sereia (2018)	dub=18:385448
-A Pequena Sereia (2023)	dub=18:447277,20:239308,20:296272	leg=20:154432
+A Pequena Sereia (2023)	dub=18:447277,20:296272	leg=20:154432
 A Pequena Sereia: A História de Ariel (2008)	dub=18:13676,20:2929,22:93622,26:93622,32:8488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774203.mp4
 A Pequena Sereia II - O Retorno Para o Mar	dub=22:93621,26:93621,32:8492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774237.mp4
 A Pequena Sereia II - O Retorno Para o Mar (2000)	dub=20:21018
@@ -2256,6 +2258,7 @@ A Queda e a Ascensão do Lutador Vampiro	dub=18:619272,22:203327,22:203326,26:20
 A QuedaA Queda (2022) (2022)	leg=20:153917
 À Queima Roupa	dub=18:61404,22:401489,22:401488,26:401489,26:401488,32:1738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803067.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802354.mp4
 À Queima-Roupa (2019)	dub=18:531503,20:40851
+A quem interessar possa, Esta vida invertida	dub=18:1361431
 A QUERIDA DO CEO NO KANSAS - CEO'S KANSAS SWEETHEART	dub=32:301706,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797586.mp4
 A QUERIDINHA DO GANGSTER	dub=32:302395,32:302412	leg=32:302395,32:302412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798291.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798411.mp4
 A QUERIDINHA PRECIOSA DO CAUDILHO MILITAR	dub=32:302399	leg=32:302399,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798422.mp4
@@ -3203,7 +3206,7 @@ Agente Asher	dub=22:33569,26:33569,32:43788,http://encontreaquix.org:80/movie/3l
 Agente Biológico (2002)	dub=18:17774,20:297258,22:141560,26:141560,32:1872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802921.mp4
 Agente C Dupla Identidade (2012)	dub=18:84336,22:354201,22:354200,26:354201,26:354200,32:43793,32:63199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782431.mp4	leg=32:63199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786863.mp4
 Agente da Revolução (2023)	dub=20:159651,22:217554,26:217554,32:63202	leg=18:1034155.mp4?lang=leg,32:63202,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786893.mp4
-Agente das Sombras (2022)	dub=18:823625,20:239341,22:159285,22:159281,26:159285,26:159281,32:8568,32:63207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774382.mp4	leg=32:63207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786919.mp4
+Agente das Sombras (2022)	dub=18:823625,22:159285,22:159281,26:159285,26:159281,32:8568,32:63207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774382.mp4	leg=32:63207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786919.mp4
 Agente das Sombras (2022) (2022)	leg=20:153986
 Agente do Futuro (2014)	dub=18:262543,22:122871,26:122871,32:255374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796411.mp4
 Agente H - Missão Resgate	dub=18:147655
@@ -3858,7 +3861,7 @@ Amizade Colorida (2011)	dub=18:50544,20:307229,22:122944,22:122942,26:122944,26:
 Amizade Colorida (2011) (2011)	leg=20:154033
 Amizade de Férias 2 (2023)	dub=18:869641,20:157962,22:210981,22:210977,26:210981,26:210977,32:54486,32:13047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784968.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775037.mp4	leg=32:63769,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787101.mp4
 Amizade de Férias 2 4K	dub=22:210978,26:210978,32:54486
-Amizade de Férias (2021)	dub=18:653349,20:239300,20:49641.mkv,22:124509,22:124500,26:124509,26:124500,32:54496,32:13043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785028.mp4	leg=32:63779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786739.mp4
+Amizade de Férias (2021)	dub=18:653349,20:49641.mkv,20:126608,22:124509,22:124500,26:124509,26:124500,32:54496,32:13043,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785028.mp4	leg=32:63779,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786739.mp4
 Amizade de Férias (2021) (2021)	leg=20:154035
 Amizade de Férias 4K	dub=22:125642,26:125642,32:54496
 Amizade Desfeita 2 - Dark Web (2018)	dub=18:505058,20:764,20:3058.mkv,22:21995,26:21995,32:47663,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783536.mp4
@@ -4264,7 +4267,6 @@ Angry Birds	dub=22:20318,26:20318,32:8636,http://encontreaquix.org:80/movie/3llo
 Angry Birds 2: O Filme (2019)	dub=18:454640,20:41735,20:21015,22:384654,22:384653,26:384654,26:384653,32:54540,32:54545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784859.mp4	leg=32:307388,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799908.mp4
 Angry Birds 2 O Filme 4K	dub=22:30631,22:30630,26:30631,26:30630,32:54540,32:54545
 Angry Birds: O Filme (2016)	dub=18:153518,20:2754,22:407620,22:407619,26:407620,26:407619
-Anhedonia (2019)	dub=20:40607
 Aniara (2019) (2019)	leg=20:154073
 Aniara Legendado	leg=22:30546,26:30546,32:64159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787067.mp4
 Aníbal: O Conquistador	dub=18:169818
@@ -4402,6 +4404,7 @@ Antebellum	dub=18:627290,22:73265,26:73265,32:64328	leg=32:64328,http://encontre
 Antebellum (2022) (2022)	leg=20:154083
 Antebellum: A Escolhida (2020)	dub=20:73543
 Antena da Raça	dub=18:741799,22:196714,26:196714
+Antes D&#039;eu Era Nós	dub=18:1575986
 Antes da Dinastia	dub=22:261107,22:261106,26:261107,26:261106,32:23734,32:64339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777860.mp4	leg=32:64339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786938.mp4
 Antes da Dinastia (2023)	dub=20:239694,20:237741
 Antes da Lua Cheia (2025)	dub=18:1468417,20:279547,22:354135,22:354134,26:354135,26:354134,32:287,32:64334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796258.mp4	leg=32:64334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786912.mp4
@@ -5034,10 +5037,9 @@ As Irmãs Vampiras	dub=18:151478
 As Irmãs Vampiras 2: O Amor Floresce	dub=18:298504
 As Irmãs Vampiras 3: Viagem para a Transilvânia	dub=18:392476
 As Ladras	dub=22:223863,22:223862,26:223863,26:223862,32:13286,32:64888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775137.mp4	leg=32:64888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787075.mp4
-As Ladras (2023)	dub=20:239315,20:160305
+As Ladras (2023)	dub=20:160305
 As Legiões de César	leg=18:168479.mp4?lang=leg
 As Legiões Emergentes	dub=22:189544,22:189542,26:189544,26:189542,32:23960,32:64893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777707.mp4	leg=32:64893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787113.mp4
-As Legiões Emergentes (2019)	dub=20:42237
 As Legiões Emergentes (2019) (2019)	leg=20:154360
 As Leis da Fronteira	dub=22:140503,22:140502,26:140503,26:140502,32:23962,32:64898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777726.mp4	leg=32:64898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787137.mp4
 As Leis da Fronteira (2021)	dub=20:76028
@@ -5064,6 +5066,7 @@ As Mãos de Meu Filho (2010)	dub=18:676650,20:283602,22:104126,26:104126,32:3773
 AS MAOS SAGRADAS DA PRINCESA	dub=32:301848	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797657.mp4
 As Marvels (2023)	dub=18:609681,20:239502,20:220083,22:246814,22:246811,26:246814,26:246811,32:54656,32:54658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784784.mp4	leg=18:609681.mp4?lang=leg,32:64909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787188.mp4
 As Massagistas Profissionais	dub=22:379447,26:379447,32:256500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796598.mp4
+As Melhores	dub=18:1300680,22:408779,26:408779
 As Melhores Coisas do Mundo	dub=22:130212,22:105230,26:130212,26:105230,32:13309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775365.mp4
 As Melhores Coisas do Mundo (2010)	dub=20:284362
 As Melhores Famílias (2020)	dub=18:742777,20:157943,22:391941,22:391940,26:391941,26:391940,32:311839,32:311853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800561.mp4	leg=32:311853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800574.mp4
@@ -5137,7 +5140,7 @@ As Tartarugas Ninja 1	dub=22:21285,26:21285,32:33631,http://encontreaquix.org:80
 As Tartarugas Ninja (1990)	dub=18:1498
 As Tartarugas Ninja 2	dub=22:21286,26:21286,32:33636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780004.mp4
 As Tartarugas Ninja (2014)	dub=18:98566,20:2936
-As Tartarugas Ninja: Caos Mutante (2023)	dub=18:614930,20:239359
+As Tartarugas Ninja: Caos Mutante (2023)	dub=18:614930
 As Tartarugas Ninja Fora das Sombras (2016)	dub=18:308531,22:41852,26:41852,32:2139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803425.mp4
 As Tartarugas Ninja II: O Segredo do Ooze (1991)	dub=18:1497
 As Tartarugas Ninja III	dub=18:1499
@@ -5270,14 +5273,14 @@ Assassino no Andar de Cima (2017)	dub=18:460096
 Assassino por Acaso (2024)	dub=18:974635,20:245884,22:278116,22:278114,26:278116,26:278114,32:54715,32:21188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784766.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777397.mp4	leg=32:65156,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786993.mp4
 Assassino por Acaso 4K	dub=22:278115,26:278115,32:54715
 Assassino Profissional	dub=18:265851
-Assassino Sem Rastro (2022)	dub=18:818397,20:239342,20:126385,22:163303,22:163291,26:163303,26:163291,32:54719,32:2179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784793.mp4	leg=32:65167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787055.mp4
+Assassino Sem Rastro (2022)	dub=18:818397,20:126385,20:126668,22:163303,22:163291,26:163303,26:163291,32:54719,32:2179,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784793.mp4	leg=32:65167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787055.mp4
 Assassino Sem Rastro 4K	dub=22:163302,26:163302,32:54719
 Assassino Virtual	dub=18:9271,22:134103,26:134103,32:2183,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803341.mp4
 Assassinos	dub=22:20943,26:20943,32:24040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778016.mp4
 Assassinos Anônimos	dub=22:30373,26:30373,32:2203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803010.mp4
 Assassinos Anônimos (2019)	dub=20:65045
 Assassinos Cibernéticos	dub=22:382353,22:382350,26:382353,26:382350,32:301356,32:301017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797313.mp4	leg=32:301017,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797012.mp4
-Assassinos da Lua das Flores (2023)	dub=18:466420,20:239325,20:209233,22:230883,22:230873,26:230883,26:230873,32:54735,32:2187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784883.mp4	leg=32:65168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787085.mp4
+Assassinos da Lua das Flores (2023)	dub=18:466420,20:209233,22:230883,22:230873,26:230883,26:230873,32:54735,32:2187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784883.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803375.mp4	leg=32:65168,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787085.mp4
 Assassinos da Lua das Flores 4K	dub=22:230884,26:230884,32:54735
 Assassinos de Aluguel	dub=18:122800,22:387037,22:387036,26:387037,26:387036,32:308841,32:308819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800040.mp4	leg=32:308819,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800263.mp4
 Assassinos de Guerra (2019)	dub=18:595108,20:688,20:1900,22:27648,26:27648,32:2199,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802976.mp4
@@ -5390,7 +5393,7 @@ Até o Limite	dub=22:181444,22:181421,26:181444,26:181421,32:43998,32:65390,http
 Até o Limite (2019)	dub=18:708560,20:40899
 Até o Limite (2022)	dub=18:4421,20:146032
 Até o Limite (2022) (2022)	leg=20:154399
-Até o Limite da Honra (2022)	dub=18:963746,20:239350,20:217471,22:326989,22:326988,26:326989,26:326988,32:2279,32:65395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803381.mp4	leg=32:65395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797041.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787383.mp4
+Até o Limite da Honra (2022)	dub=18:963746,20:217471,22:326989,22:326988,26:326989,26:326988,32:2279,32:65395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803381.mp4	leg=32:65395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797041.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787383.mp4
 Até o Limite LEG (2022)	leg=20:146010
 Até o Último Homem (2016)	dub=18:324786,20:41751,20:689,22:100434,26:100434,32:54745,32:24051,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784975.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778092.mp4
 Ate O Ultimo Homem 4K	dub=22:100430,26:100430,32:54745
@@ -5613,7 +5616,7 @@ Aventuras nas Alturas 4K	dub=22:380282,22:380281,26:380282,26:380281,32:289919,3
 Aventuras no Fundo do Mar	dub=18:454291,22:311923,22:311922,26:311923,26:311922,32:8795,32:65503,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774313.mp4	leg=32:65503,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787151.mp4
 Aventuras no Paraíso	dub=18:52736,22:344547,22:344546,26:344547,26:344546,32:13425,32:65524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775335.mp4	leg=32:65524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787262.mp4
 Aves de Rapina (2020)	dub=20:3151
-Aves de Rapina: Arlequina e sua Emancipação Fantabulosa (2020)	dub=18:495764,20:41752,20:239303,22:100005,26:100005,32:54785,32:2287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784831.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803475.mp4
+Aves de Rapina: Arlequina e sua Emancipação Fantabulosa (2020)	dub=18:495764,20:41752,20:899,22:100005,26:100005,32:54785,32:2287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784831.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803475.mp4
 Aves de Rapina Arlequina e sua Emancipação Fantabulosa 4K	dub=22:41985,26:41985,32:54785
 Avicii Meu Nome é Tim	dub=18:1275945,22:302710,26:302710,32:65529	leg=32:65529,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787287.mp4
 Avicii: Meu Último Show (2024)	dub=18:1397314,20:254726	leg=20:261299

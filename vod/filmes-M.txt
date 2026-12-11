@@ -24,7 +24,6 @@ A Mula 4K	dub=22:359089,22:22678,26:359089,26:22678,32:54207,32:54212
 A Mulher no Jardim 4K	dub=22:328087,26:328087,32:54217
 A Mulher Secreta 4K	dub=22:394618,26:394618,32:313899
 As Marvels 4K	dub=22:246813,22:246812,26:246813,26:246812,32:54656,32:54658
-As Melhores	dub=22:408779,26:408779
 M-8: Quando a Morte Socorre a Vida (2019)	dub=18:651906,20:65431,22:96029,26:96029,32:27511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778955.mp4
 M - A Última Esperança (2023)	dub=18:829361,20:247362,22:284035,22:284034,26:284035,26:284034,32:27502,32:77477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778903.mp4	leg=32:77477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789797.mp4
 M. Butterfly (1993)	dub=18:1413,20:284611,22:138880,26:138880,32:42151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782164.mp4
@@ -506,7 +505,7 @@ Maria e José - Uma Adaptação da Novela Jesus	dub=22:300663,26:300663,32:40877
 Maria e José - Uma Adaptação da Novela Jesus (2024)	dub=20:252840
 Maria Legendado	leg=22:22865,26:22865,32:77900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789916.mp4
 Maria Madalena	dub=22:21529,26:21529,32:40882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805392.mp4
-Maria Madalena (2018)	dub=20:6067,20:6068
+Maria Madalena (2018)	dub=20:6068
 Maria: Mãe do Filho de Deus (2003)	dub=18:84758,20:282830,22:110741,26:110741
 María, ¡Me muero! (2024)	dub=18:1360170
 Maria Montessori - Ensinando com Amor (2023)	dub=18:959395,20:282300,22:361359,22:361358,26:361359,26:361358,32:666,32:77914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796176.mp4	leg=32:77914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789991.mp4
@@ -713,7 +712,7 @@ Mauricio Meirelles: Levando o Caos (2020)	dub=20:42098
 Maus Hábitos	dub=22:401987,22:401986,26:401987,26:401986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802843.mp4	leg=18:8220.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802800.mp4
 Maus Momentos no Hotel Royale (2018)	dub=18:446021,20:813,22:22044,26:22044,32:44883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782697.mp4
 Maverick (1994)	dub=18:9359,20:268665,22:341061,22:341060,26:341061,26:341060,32:4907,32:78132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803832.mp4	leg=32:78132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790039.mp4
-Mavka: Aventura na Floresta (2023)	dub=18:459003,20:239334,20:209215,22:230899,22:230898,26:230899,26:230898,32:9992,32:78127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774107.mp4	leg=32:78127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790010.mp4
+Mavka: Aventura na Floresta (2023)	dub=18:459003,20:209215,22:230899,22:230898,26:230899,26:230898,32:9992,32:78127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774107.mp4	leg=32:78127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790010.mp4
 Max Ernst - Der Surrealist und das faschistische Trampeltier	dub=22:376052,26:376052,32:253699	leg=32:253699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795615.mp4
 Max: Fidelidade Assassina	dub=18:41759
 Max Manus: O Homem da Guerra	dub=18:13752
@@ -879,7 +878,7 @@ Megan Thee Stallion Por Ela Mesma	dub=18:1371206,22:295707,26:295707,32:78260	le
 Megarromantico	dub=22:21443,26:21443,32:16588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776269.mp4
 Megarromântico (2019)	dub=20:40717
 Megaterremoto (2023)	dub=18:1089345,20:240086,22:267758,22:267757,26:267758,26:267757,32:36075,32:78265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780688.mp4	leg=32:78265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789971.mp4
-Megatubarão 2 (2023)	dub=18:615656,20:239301,20:158031,22:211632,22:211629,26:211632,26:211629,32:56845,32:4933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785526.mp4	leg=32:78270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789995.mp4
+Megatubarão 2 (2023)	dub=18:615656,20:158031,22:211632,22:211629,26:211632,26:211629,32:56845,32:4933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785526.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803691.mp4	leg=32:78270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789995.mp4
 Megatubarão 2 4K	dub=22:211630,26:211630,32:56845
 Megatubarão (2018)	dub=18:345940,20:3175,20:41831,22:98619,26:98619,32:56840,32:4926,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785496.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803624.mp4
 Megatubarao 4K	dub=22:98635,26:98635,32:56840
@@ -1022,7 +1021,7 @@ Mergulho (2022)	dub=18:1037603,20:146978
 Mergulho Noturno (2024)	dub=18:1072342,20:223015,22:252064,22:246436,26:252064,26:246436,32:56869,32:49727,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785215.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783834.mp4	leg=32:78447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790597.mp4
 Mergulho Noturno 4K	dub=22:253539,26:253539,32:56869
 Mergulho Profundo	dub=18:168399,22:388693,22:388692,26:388693,26:388692,32:310052,32:310033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800317.mp4	leg=32:310033,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800612.mp4
-Mergulho Radical	dub=18:11968,22:405792,22:405791,26:405792,26:405791,32:4956,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803895.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084988.mp4
+Mergulho Radical	dub=18:11968,22:405792,22:405791,26:405792,26:405791,32:4956	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084988.mp4
 Mergulho Radical 2: Os Recifes	dub=18:16931
 Mermaid's Curse 2: Return of the Witch (2025)	dub=18:1323800
 Merv (2025)	dub=18:1255775,20:280265,22:356898,22:356897,26:356898,26:356897,32:56878,32:686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785273.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795592.mp4	leg=32:78457,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789964.mp4
@@ -1072,7 +1071,7 @@ MEU AMANTE BILIONARIO	dub=32:302121	leg=32:302121,http://encontreaquix.org:80/mo
 Meu Amante e um Sniper	dub=32:303291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799164.mp4
 MEU AMANTE JOVEM CEO	dub=32:301994	leg=32:301994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798273.mp4
 MEU AMANTE SUBSTITUTO - MY SUBSTITUTE LOVER	dub=32:301986	leg=32:301986,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798007.mp4
-Meu Amigãozão: O Filme (2022)	dub=18:957838,20:129986,22:200858,26:200858,32:10026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774405.mp4
+Meu Amigãozão: O Filme (2022)	dub=18:957838,22:200858,26:200858,32:10026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774405.mp4
 Meu Amigo	dub=32:53456,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784974.mp4
 Meu Amigo Bicho-Papão	dub=18:70772
 Meu Amigo Dahmer	dub=18:445040,22:45099,26:45099,32:27832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778681.mp4
@@ -1243,7 +1242,7 @@ Meu Novo Brinquedo (2022)	dub=18:865498,20:173071,22:229171,22:229164,26:229171,
 Meu Ódio Será Sua Herança (1969)	dub=18:576,20:63963,22:371905,22:371904,26:371905,26:371904,32:35051,32:250483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780623.mp4	leg=32:250483,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794897.mp4
 Meu Outro Eu	dub=18:252529
 Meu Padrasto Malvado (2019)	dub=18:594290,20:287516,22:48266,26:48266,32:44909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782870.mp4
-Meu Pai (2020)	dub=18:600354,20:41833,20:42379,22:101178,26:101178,32:56930,32:27900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785656.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778700.mp4
+Meu Pai (2020)	dub=18:600354,20:41833,20:42379,22:101178,26:101178,32:27900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785656.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778700.mp4
 Meu Pai 4K	dub=22:101187,26:101187,32:56930
 Meu pai e Chefao Secreto	dub=32:301435,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797240.mp4
 Meu Pai É o Lendário Titã	dub=32:98466,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794846.mp4
@@ -1568,7 +1567,7 @@ Minha Rainha	dub=32:28008,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30
 Minha Rainha Tregua Nunca Mais	dub=22:389590,26:389590
 Minha Reputação	dub=18:123295
 Minha Sogra Me Odeia (2022)	leg=18:1049038.mp4?lang=leg,20:156132
-Minha Solidão Tem Asas (2023)	dub=18:1119355,20:239423,20:218815,22:241787,22:241786,26:241787,26:241786,32:28013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779057.mp4
+Minha Solidão Tem Asas (2023)	dub=18:1119355,20:218815,22:241787,22:241786,26:241787,26:241786,32:28013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779057.mp4
 Minha Super Ex-Namorada (2006)	dub=18:4474,20:2639,22:105250,26:105250,32:28018,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779079.mp4
 Minha Teoria da Popularidade (2024)	dub=18:1163029,20:239643,20:234068,22:256927,22:256926,26:256927,26:256926,32:16825,32:78912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776244.mp4	leg=32:78912,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790016.mp4
 MINHA TIA E A MAGNATA	dub=32:302295	leg=32:302295,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798258.mp4
@@ -1943,7 +1942,7 @@ Morte a Pinochet (2020)	dub=18:725905,20:159385,22:226078,22:226069,26:226078,26
 Morte Abaixo de Zero	dub=18:551369,22:200992,22:200991,26:200992,26:200991,32:28096,32:79369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778672.mp4	leg=32:79369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790431.mp4
 Morte Antes do Casamento (2025)	dub=18:1325482,20:255139,22:310404,22:310403,26:310404,26:310403,32:16942,32:79379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776203.mp4	leg=20:261303,32:79379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790476.mp4
 Morte ao Biquíni!	dub=22:394743,26:394743,32:314525	leg=32:314525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801230.mp4
-Morte ao Verão (2022)	dub=18:637401,20:126125,22:161542,22:161524,26:161542,26:161524,32:16946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776259.mp4
+Morte ao Verão (2022)	dub=18:637401,22:161542,22:161524,26:161542,26:161524,32:16946,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776259.mp4
 Morte às Seis da Tarde	dub=22:44561,26:44561,32:5150,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803877.mp4
 Morte de um Operador de TeleMarketing (2021)	dub=18:735812,22:158017,22:158015,26:158017,26:158015,32:16950,32:79386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776283.mp4	leg=20:158032,32:79386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790152.mp4
 Morte de um Unicórnio	dub=22:333241,26:333241,32:79384	leg=32:79384,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790122.mp4
@@ -2185,7 +2184,7 @@ Música Para Morrer de Amor (2019)	dub=18:643286,20:40872,22:75044,26:75044,32:4
 Música para Quando as Luzes Se Apagam	dub=18:469950
 Musk	dub=22:404379,26:404379	leg=18:1096228.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806526.mp4
 Mussum: O Filmis (2023)	dub=18:937949,20:216343,22:233482,26:233482,32:38646,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781284.mp4
-Mussum - Um Filme do Cacildis (2019)	dub=18:565955,20:42713,20:947,22:28686,26:28686
+Mussum - Um Filme do Cacildis (2019)	dub=18:565955,20:947,22:28686,26:28686
 Mutação	dub=22:254855,22:254854,26:254855,26:254854,32:49852,32:79602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783762.mp4	leg=32:79602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790433.mp4
 Mutação (2021)	dub=20:227964
 Mutano Lobo Solitário	dub=22:309932,22:309931,26:309932,26:309931,32:10199,32:79617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774355.mp4	leg=32:79617,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790514.mp4
@@ -2262,7 +2261,6 @@ O Mistério de Maya 4K	dub=22:407738,26:407738
 O Misterio do Relogio na Parede 4K	dub=22:21496,26:21496,32:57572
 O Mochileiro Kai Herói ou Assassino 4K	dub=22:393189,26:393189,32:312537
 O Monastério 4K	dub=22:370146,26:370146,32:249170
-O Monstro do Pântano do Sul	dub=22:408345,26:408345
 O Mundo Depois de Nós 4K	dub=22:235507,26:235507,32:57582
 O Mundo Não é o Bastante	dub=22:94139,26:94139,32:256156
 O Mundo Nas Minhas Maos	dub=22:389614,26:389614

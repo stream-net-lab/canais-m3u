@@ -2393,6 +2393,23 @@
 2	77	dub	21:234255
 2	78	dub	21:234244
 2	79	dub	21:234246
+@Mordida de Amor
+1	1	dub	19:224333/1/1
+1	1	leg	19:224333/1/1.mp4?lang=leg
+1	2	dub	19:224333/1/2
+1	2	leg	19:224333/1/2.mp4?lang=leg
+1	3	dub	19:224333/1/3
+1	3	leg	19:224333/1/3.mp4?lang=leg
+1	4	dub	19:224333/1/4
+1	4	leg	19:224333/1/4.mp4?lang=leg
+1	5	dub	19:224333/1/5
+1	5	leg	19:224333/1/5.mp4?lang=leg
+1	6	dub	19:224333/1/6
+1	6	leg	19:224333/1/6.mp4?lang=leg
+1	7	dub	19:224333/1/7
+1	7	leg	19:224333/1/7.mp4?lang=leg
+1	8	dub	19:224333/1/8
+1	8	leg	19:224333/1/8.mp4?lang=leg
 @More than a Married Couple, but Not Lovers
 1	1	dub	19:139287/1/1,https://nsrv.classotaku.app/file/classgg/6969/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2885498.mp4
 1	1	leg	19:139287/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/2056/1.mp4
@@ -2740,8 +2757,8 @@
 2	1	dub	19:94801/2/1
 2	2	dub	19:94801/2/2
 2	3	dub	19:94801/2/3
-2	4	dub	19:94801/2/4,19:94801/2/4.m3u8
-2	5	dub	19:94801/2/5,19:94801/2/5.m3u8
+2	4	dub	19:94801/2/4.m3u8,19:94801/2/4
+2	5	dub	19:94801/2/5.m3u8,19:94801/2/5
 2	6	dub	19:94801/2/6
 @Moshidora
 1	1	leg	https://nsrv.classotaku.app/file/classgg/2564/1.mp4
@@ -2936,10 +2953,3 @@
 1	4	dub	21:286292
 1	5	dub	21:286293
 1	6	dub	21:286294
-@Motos Sagradas
-1	1	dub	19:67760/1/1,23:144993,27:144993,33:52966,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835520.mp4
-1	2	dub	19:67760/1/2,23:144994,27:144994,33:52967,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835521.mp4
-1	3	dub	19:67760/1/3,23:144995,27:144995,33:52968,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835522.mp4
-1	4	dub	19:67760/1/4,23:144996,27:144996,33:52970,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835523.mp4
-1	5	dub	19:67760/1/5,23:144997,27:144997,33:52971,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835524.mp4
-1	6	dub	19:67760/1/6,23:144998,27:144998,33:52972,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2835525.mp4

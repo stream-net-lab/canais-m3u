@@ -344,6 +344,7 @@ Vida Após a Luta	dub=18:1289601
 Vida Após a Vida (2020)	dub=18:422709,20:282391,22:301674,22:301673,26:301674,26:301673,32:36698,32:95349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780932.mp4	leg=32:95349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793824.mp4
 Vida Após Beth	dub=18:244566
 Vida Bandida (2001)	dub=18:3172,20:253788,22:104517,26:104517,32:20827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777232.mp4
+Vida de Atriz	dub=18:1481908
 Vida de Cabra	dub=18:472221,22:282131,26:282131,32:95351	leg=32:95351,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793856.mp4
 Vida de Cachorro	dub=18:36208,22:128566,26:128566,32:20831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777259.mp4
 Vida de Campeã (2020)	dub=18:702654,20:160215
@@ -537,6 +538,7 @@ Virgem Maria 4K	dub=22:406723,26:406723
 Virgin Forest	leg=18:985932.mp4?lang=leg
 Virgin Punk: Clockwork Girl	dub=18:1360829
 Virgínia e Adelaide (2025)	dub=18:1212113,20:274369,22:347363,22:347362,26:347363,26:347362,32:39599,32:95601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781528.mp4	leg=32:95601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793703.mp4
+Virtuosas	dub=18:1419806
 VIRUNGA (2014)	dub=18:263614
 Vírus	dub=32:33210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780321.mp4	leg=32:306412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799321.mp4
 Vírus [25769]	dub=18:25769,22:383385,22:383384,26:383385,26:383384,32:33210,32:306412
@@ -771,6 +773,7 @@ Vozes do Além	dub=18:11804
 Vozes do Passado	dub=22:385047,22:385046,26:385047,26:385046,32:52708,32:95823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784329.mp4	leg=32:95823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793932.mp4
 Vozes do Passado (2020)	dub=18:719033
 Vozes do Passado (2022)	dub=20:91156	leg=18:74027.mp4?lang=leg
+Vozes do talian	dub=18:1555722
 Vozes e Vultos (2021)	dub=18:631060,20:65400,22:104135,26:104135,32:33224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779956.mp4
 Vozes na Escuridão (2020)	dub=18:754983,22:407695,22:407694,26:407695,26:407694,32:52713,32:95830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784358.mp4	leg=20:158563,32:95830,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793966.mp4
 Vozes que Inspiram (2020)	dub=18:653747,20:42577,22:89751,26:89751
