@@ -1,0 +1,19 @@
+{
+  "tag": "v4.4.0",
+  "versao": "4.4.0",
+  "codigo": 40400,
+  "data": "2026-12-14",
+  "notas": "TV & Filmes v4.4.0 (TV Box e Celular): Migração para servidor privado criptografado com proteção contra acesso externo, mantendo 100% dos canais ao vivo, filmes, séries e atualizações automáticas.",
+  "arquivos": {
+    "tvbox": {
+      "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes.apk",
+      "bytes": 4053197,
+      "sha256": "d252a1c1e59b66ddbc80b2aabe1481c0967c29930cf4b36ac70fdcc74fb30b22"
+    },
+    "celular": {
+      "url": "https://stream-net-lab.github.io/canais-m3u/tv-filmes-celular.apk",
+      "bytes": 9375268,
+      "sha256": "4b7d1e5ad84419ca6fcb6605bad37300200b2ef298393ca894dad534c5f52868"
+    }
+  }
+}
